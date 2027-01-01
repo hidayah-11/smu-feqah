@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Ulang Kaji & Bank Soalan SMU Tingkatan 4 | Al-Fiqh Al-Islami</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Langkau ke kandungan utama</a>
+
+  <!-- Navigasi Melekat (Sticky Navigation) -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">SMU • T4</div>
+        <div>
+          <span class="brand-title">Portal Akademik SMU (YIK)</span>
+          <span class="brand-sub">Bank Soalan & Panduan Menjawab Tingkatan 4</span>
+        </div>
+      </div>
+      <nav aria-label="Navigasi Utama" class="main-nav">
+        <a href="#bank-soalan" class="nav-link active" data-tab="soalan">Bank Soalan (2024–2026)</a>
+        <a href="#nota-ringkas" class="nav-link" data-tab="nota">Nota Penggal 1 & 2</a>
+        <a href="#panduan-kata-kunci" class="nav-link" data-tab="panduan">Kata Kunci Arab</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Institusi -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-meta">
+        <span class="pill">Kod Mata Pelajaran: 06/1</span>
+        <span class="pill pill-accent">Sukatan Yayasan Islam Kelantan (YIK)</span>
+      </div>
+      <h1>Al-Fiqh Al-Islami <span class="arabic-heading" lang="ar" dir="rtl">(الفقه الإسلامي)</span></h1>
+      <p class="hero-desc">
+        Himpunan soalan sebenar Syahadah Al-Rabi'ah Al-Thanawiyah (SMU Tingkatan 4) bagi tahun 2024, 2025, dan 2026 yang dilengkapi terjemahan Bahasa Melayu, rujukan jawapan berpandukan buku teks, serta teknik menjawab peperiksaan.
+      </p>
+      <div class="hero-stats" aria-label="Statistik Kandungan">
+        <div class="stat-card">
+          <strong id="stat-soalan">21</strong>
+          <span>Set Soalan Utama</span>
+        </div>
+        <div class="stat-card">
+          <strong>3 Tahun</strong>
+          <span>2024 • 2025 • 2026</span>
+        </div>
+        <div class="stat-card">
+          <strong>Dwibahasa</strong>
+          <span>Arab (Syakl) & Melayu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container main-layout">
+    <!-- SEKSYEN 1: BANK SOALAN -->
+    <section id="bank-soalan" class="tab-panel active" aria-labelledby="heading-soalan">
+      <div class="section-header">
+        <div>
+          <h2 id="heading-soalan">Bank Soalan Peperiksaan SMU (06/1)</h2>
+          <p class="section-subtitle">Gunakan kawalan di bawah untuk menapis tahun peperiksaan atau menguji kefahaman Bahasa Arab terlebih dahulu.</p>
+        </div>
+      </div>
+
+      <!-- Panel Penapis & Kawalan Interaktif -->
+      <div class="controls-bar" role="region" aria-label="Penapis dan Kawalan Paparan">
+        <div class="filter-group">
+          <label for="filter-tahun">Tahun Peperiksaan:</label>
+          <select id="filter-tahun" class="select-input">
+            <option value="semua">Semua Tahun (2024 – 2026)</option>
+            <option value="2026">SMU 2026 (Oktober 2026)</option>
+            <option value="2025">SMU 2025 (November 2025)</option>
+            <option value="2024">SMU 2024 (Disember 2024)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-bahagian">Bahagian Kertas:</label>
+          <select id="filter-bahagian" class="select-input">
+            <option value="semua">Semua Bahagian (1 & 2)</option>
+            <option value="القسم الأول">القسم الأول (Bahagian 1 — Pilih 3/4)</option>
+            <option value="القسم الثاني">القسم الثاني (Bahagian 2 — Pilih 2/3)</option>
+          </select>
+        </div>
+
+        <div class="filter-group search-box">
+          <label for="search-input">Cari Bab / Kata Kunci:</label>
+          <input type="search" id="search-input" class="text-input" placeholder="Contoh: الوضوء, zakat, tayamum, haid..." />
+        </div>
+
+        <div class="toggle-actions">
+          <button type="button" id="toggle-all-trans" class="btn btn-outline" aria-pressed="true">
+            Sembunyi Semua Terjemahan
+          </button>
+          <button type="button" id="toggle-all-ans" class="btn btn-primary" aria-pressed="false">
+            Papar Semua Jawapan & Tip
+          </button>
+        </div>
+      </div>
+
+      <!-- Senarai Kad Soalan Dijana Oleh JS -->
+      <div id="questions-container" class="questions-grid" aria-live="polite">
+        <p class="loading-text">Memuatkan bank soalan Al-Fiqh Al-Islami...</p>
+      </div>
+    </section>
+
+    <!-- SEKSYEN 2: NOTA RINGKAS PENGGAL 1 & SEMESTER 2 -->
+    <section id="nota-ringkas" class="tab-panel" hidden aria-labelledby="heading-nota">
+      <div class="section-header">
+        <div>
+          <h2 id="heading-nota">Nota Padat Sukatan Tingkatan 4 (Penggal 1 & Semester 2)</h2>
+          <p class="section-subtitle">Rumusan takrif, syarat, rukun, dan pembahagian bab penting merujuk buku teks Fiqh Tingkatan 4.</p>
+        </div>
+        <div class="filter-group">
+          <label for="filter-penggal">Saringan Penggal:</label>
+          <select id="filter-penggal" class="select-input">
+            <option value="semua">Semua Bab (Penggal 1 & Semester 2)</option>
+            <option value="Penggal 1">Penggal 1 (Toharah, Air, Siwak, Wuduk, Solat)</option>
+            <option value="Semester 2">Semester 2 (Mandi, Tayamum, Najis, Haid, Jenazah, Zakat)</option>
+          </select>
+        </div>
+      </div>
+      <div id="notes-container" class="notes-grid"></div>
+    </section>
+
+    <!-- SEKSYEN 3: PANDUAN KATA KUNCI SOALAN ARAB -->
+    <section id="panduan-kata-kunci" class="tab-panel" hidden aria-labelledby="heading-panduan">
+      <div class="section-header">
+        <div>
+          <h2 id="heading-panduan">Panduan Memahami Kata Kunci Soalan Bahasa Arab</h2>
+          <p class="section-subtitle">Kenali arahan soalan peperiksaan YIK supaya jawapan menepati kehendak pemarkahan.</p>
+        </div>
+      </div>
+      <div class="keywords-grid">
+        <article class="keyword-card">
+          <div class="kw-ar" lang="ar" dir="rtl">عَرِّفْ ... لُغَةً وَشَرْعًا</div>
+          <h3>Takrifkan pada bahasa dan syarak</h3>
+          <p>Pastikan anda menulis kedua-dua bahagian definisi. Jika soalan hanya menyebut <strong>شَرْعًا</strong>, tulis istilah syarak sahaja.</p>
+        </article>
+        <article class="keyword-card">
+          <div class="kw-ar" lang="ar" dir="rtl">بَيِّنِ الْحُكْمَ فِيمَا يَأْتِي</div>
+          <h3>Nyatakan hukum bagi perkara berikut</h3>
+          <p>Gunakan istilah hukum fiqh yang tepat: <strong>وَاجِبٌ</strong> (Wajib), <strong>سُنَّةٌ / مُسْتَحَبٌّ</strong> (Sunat), <strong>مَكْرُوهٌ</strong> (Makruh), <strong>حَرَامٌ</strong> (Haram), <strong>صَحِيحٌ</strong> (Sah), atau <strong>لاَ تَصِحُّ / بَاطِلَةٌ</strong> (Tidak sah/Batal).</p>
+        </article>
+        <article class="keyword-card">
+          <div class="kw-ar" lang="ar" dir="rtl">اُذْكُرْ ... فَقَطْ</div>
+          <h3>Sebutkan ... sahaja</h3>
+          <p>Perhatikan bilangan yang diminta (contoh: <em>اثْنَيْنِ فَقَطْ</em> = dua sahaja). Berikan isi yang paling tepat dan jelas tanpa huraian meleret.</p>
+        </article>
+        <article class="keyword-card">
+          <div class="kw-ar" lang="ar" dir="rtl">وَضِّحْ / فَصِّلْ</div>
+          <h3>Jelaskan / Perincikan</h3>
+          <p>Memerlukan penerangan langkah demi langkah (seperti cara beristinjak) atau pecahan dua keadaan hukum (seperti hukum berhimpun dua mandi).</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Portal Pembelajaran SMU Tingkatan 4</strong> — Disusun sebagai bahan rujukan ulang kaji pelajar berpandukan buku teks Fiqh Tingkatan 4 (Sukatan YIK).</p>
+      <p class="footer-note">Nota: Cadangan jawapan adalah rujukan akademik berdasarkan buku teks dan bukan skema pemarkahan rasmi peperiksaan.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
