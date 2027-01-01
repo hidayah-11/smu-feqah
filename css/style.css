@@ -562,3 +562,642 @@ body {
     font-size: 1.3rem;
   }
 }
+
+/* Subject switcher */
+.subject-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: rgba(15, 76, 58, 0.05);
+}
+
+.subject-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.subject-link span {
+  font-size: 0.7rem;
+  opacity: 0.78;
+}
+
+.subject-link:hover,
+.subject-link:focus-visible {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.subject-link.active,
+.subject-link[aria-current="page"] {
+  background: var(--primary);
+  color: #fff;
+}
+
+.subject-link:focus-visible,
+.subject-switcher:focus-within {
+  outline: 3px solid rgba(180, 131, 39, 0.42);
+  outline-offset: 2px;
+}
+
+/* Al-Tauhid royal gold and warm ivory theme */
+.tauhid-page {
+  --tauhid-ink: #3b2b18;
+  --tauhid-muted: #74634b;
+  --tauhid-amber: #9a6416;
+  --tauhid-amber-dark: #65420f;
+  --tauhid-gold: #d3a443;
+  --tauhid-gold-light: #f3d996;
+  --tauhid-ivory: #fffaf0;
+  --tauhid-paper: #f6efdf;
+  --tauhid-line: #e7dbc2;
+  background: linear-gradient(180deg, #f8f1e3 0%, #fffaf0 420px);
+  color: var(--tauhid-ink);
+}
+
+.tauhid-page .site-header {
+  background: rgba(255, 250, 240, 0.94);
+  border-color: var(--tauhid-line);
+}
+
+.tauhid-page .brand {
+  text-decoration: none;
+}
+
+.tauhid-page .brand-badge {
+  background: linear-gradient(135deg, #795017, #b27b22);
+}
+
+.tauhid-page .brand-title {
+  color: var(--tauhid-amber-dark);
+}
+
+.tauhid-page .brand-sub {
+  color: var(--tauhid-muted);
+}
+
+.tauhid-page .subject-switcher {
+  border-color: #e5d4b2;
+  background: rgba(153, 100, 22, 0.07);
+}
+
+.tauhid-page .subject-link:hover,
+.tauhid-page .subject-link:focus-visible {
+  background: #f3e7ca;
+  color: var(--tauhid-amber-dark);
+}
+
+.tauhid-page .subject-link.active,
+.tauhid-page .subject-link[aria-current="page"] {
+  background: linear-gradient(135deg, #805217, #a66d18);
+  color: #fffaf0;
+}
+
+.tauhid-page .subject-link:focus-visible,
+.tauhid-page .subject-switcher:focus-within {
+  outline-color: rgba(154, 100, 22, 0.42);
+}
+
+.tauhid-page .tauhid-nav .nav-link {
+  color: var(--tauhid-muted);
+}
+
+.tauhid-page .tauhid-nav .nav-link:hover {
+  background: #f3e7ca;
+  color: var(--tauhid-amber-dark);
+}
+
+.tauhid-page .tauhid-nav .nav-link.active {
+  background: var(--tauhid-amber-dark);
+  color: var(--tauhid-ivory);
+}
+
+.tauhid-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 64px 0 52px;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(245, 204, 112, 0.28), transparent 34%),
+    linear-gradient(118deg, #47300f 0%, #775018 45%, #9b681d 100%);
+  color: var(--tauhid-ivory);
+}
+
+.tauhid-hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(47, 31, 10, 0.16), transparent 72%);
+  content: "";
+}
+
+.tauhid-geometry {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: min(58%, 760px);
+  height: 100%;
+  color: rgba(255, 229, 164, 0.2);
+}
+
+.tauhid-hero-content {
+  position: relative;
+}
+
+.tauhid-kickers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.tauhid-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 226, 156, 0.45);
+  border-radius: 999px;
+  background: rgba(255, 249, 232, 0.12);
+  color: #fff4d7;
+  font-size: 0.82rem;
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+}
+
+.tauhid-badge svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.tauhid-badge-soft {
+  color: #ffe4a3;
+  background: rgba(47, 31, 10, 0.2);
+}
+
+.tauhid-eyebrow,
+.tauhid-overline {
+  margin: 0 0 8px;
+  color: #f2d18a;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.tauhid-hero h1 {
+  margin: 0;
+  color: #fffaf0;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+.tauhid-hero h1 span {
+  display: inline-block;
+  margin-inline-start: 0.12em;
+  color: #f4d58f;
+  font-family: var(--font-arabic);
+  font-size: 0.9em;
+  letter-spacing: 0;
+}
+
+.tauhid-lead {
+  max-width: 690px;
+  margin: 18px 0 30px;
+  color: rgba(255, 250, 240, 0.9);
+  font-size: clamp(1rem, 2vw, 1.12rem);
+}
+
+.tauhid-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tauhid-stats > div {
+  min-width: 145px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 226, 156, 0.33);
+  border-radius: 12px;
+  background: rgba(48, 32, 11, 0.34);
+  backdrop-filter: blur(6px);
+}
+
+.tauhid-stats strong,
+.tauhid-stats span {
+  display: block;
+}
+
+.tauhid-stats strong {
+  color: #fffaf0;
+  font-size: 1.05rem;
+}
+
+.tauhid-stats span {
+  color: rgba(255, 241, 209, 0.8);
+  font-size: 0.78rem;
+}
+
+.tauhid-main {
+  padding-top: 42px;
+  padding-bottom: 76px;
+}
+
+.tauhid-panel[hidden] {
+  display: none;
+}
+
+.tauhid-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.tauhid-overline {
+  color: var(--tauhid-amber);
+}
+
+.tauhid-section-heading h2 {
+  margin: 0;
+  color: var(--tauhid-amber-dark);
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+  line-height: 1.25;
+}
+
+.tauhid-section-heading p:not(.tauhid-overline) {
+  margin: 8px 0 0;
+  color: var(--tauhid-muted);
+}
+
+.tauhid-controls {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.75fr) minmax(190px, 1fr) minmax(220px, 1.4fr);
+  gap: 14px;
+  align-items: end;
+  margin-bottom: 24px;
+  padding: 18px;
+  border: 1px solid var(--tauhid-line);
+  border-radius: 16px;
+  background: rgba(255, 252, 245, 0.88);
+  box-shadow: 0 8px 24px rgba(89, 61, 20, 0.06);
+}
+
+.tauhid-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--tauhid-ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.tauhid-field select,
+.tauhid-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #d9c9aa;
+  border-radius: 9px;
+  background: #fffdf8;
+  color: var(--tauhid-ink);
+  font: inherit;
+}
+
+.tauhid-field select:focus-visible,
+.tauhid-field input:focus-visible,
+.tauhid-toggle:focus-visible {
+  outline: 3px solid rgba(173, 120, 33, 0.35);
+  outline-offset: 2px;
+}
+
+.tauhid-toggle-row {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.tauhid-toggle {
+  min-height: 40px;
+  padding: 8px 13px;
+  border: 1px solid #d8c49c;
+  border-radius: 999px;
+  background: #fffaf0;
+  color: var(--tauhid-amber-dark);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.tauhid-toggle:hover {
+  border-color: var(--tauhid-amber);
+  background: #f7edda;
+}
+
+.tauhid-toggle[aria-pressed="true"] {
+  border-color: var(--tauhid-amber-dark);
+  background: var(--tauhid-amber-dark);
+  color: #fffaf0;
+}
+
+.tauhid-question-list,
+.tauhid-notes-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.tauhid-question-card,
+.tauhid-note-card,
+.tauhid-empty {
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid var(--tauhid-line);
+  border-radius: 16px;
+  background: var(--tauhid-ivory);
+  box-shadow: 0 8px 24px rgba(89, 61, 20, 0.055);
+}
+
+.tauhid-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee4d2;
+}
+
+.tauhid-question-meta,
+.tauhid-note-meta {
+  color: var(--tauhid-amber);
+  font-size: 0.77rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.tauhid-question-meta i {
+  padding: 0 4px;
+  color: #c5a35f;
+  font-style: normal;
+}
+
+.tauhid-card-heading h3,
+.tauhid-note-card h3 {
+  margin: 5px 0 0;
+  color: var(--tauhid-amber-dark);
+  font-size: 1.12rem;
+}
+
+.tauhid-question-number {
+  flex: 0 0 auto;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #e7d4a9;
+  border-radius: 13px;
+  background: #f7edda;
+  color: var(--tauhid-amber-dark);
+  font-family: var(--font-arabic);
+  font-size: 1.2rem;
+}
+
+.tauhid-subquestion {
+  padding: 16px 0;
+  border-bottom: 1px solid #f0e8da;
+}
+
+.tauhid-subquestion:last-of-type {
+  border-bottom: 0;
+}
+
+.tauhid-arabic {
+  margin: 0;
+  color: #4a3418;
+  font-family: var(--font-arabic);
+  font-size: 1.4rem;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.tauhid-translation,
+.tauhid-answer,
+.tauhid-note-card > p:not(.tauhid-arabic) {
+  margin: 10px 0 0;
+  color: var(--tauhid-muted);
+  white-space: pre-line;
+}
+
+.tauhid-answer {
+  padding: 12px 14px;
+  border-inline-start: 3px solid var(--tauhid-gold);
+  border-radius: 0 8px 8px 0;
+  background: #f8f0df;
+  color: var(--tauhid-ink);
+}
+
+.tauhid-answer .tauhid-arabic {
+  font-size: 1.25rem;
+}
+
+.tauhid-tip {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border: 1px solid #eed9a8;
+  border-radius: 10px;
+  background: #fff6df;
+  color: #674718;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.tauhid-empty {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-style: dashed;
+  background: rgba(255, 250, 240, 0.74);
+  color: var(--tauhid-muted);
+}
+
+.tauhid-empty p {
+  margin: 0;
+}
+
+.tauhid-empty-star {
+  flex: 0 0 auto;
+  color: var(--tauhid-gold);
+  font-size: 1.9rem;
+  line-height: 1;
+}
+
+.tauhid-notes-heading {
+  align-items: flex-end;
+}
+
+.tauhid-term-filter {
+  width: min(100%, 240px);
+}
+
+.tauhid-notes-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+.tauhid-note-meta {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: #f4ead4;
+}
+
+.tauhid-note-card h3 {
+  margin-bottom: 10px;
+}
+
+.tauhid-note-card .tauhid-arabic {
+  padding: 12px 0;
+  border-top: 1px solid #eee4d2;
+  border-bottom: 1px solid #eee4d2;
+  font-size: 1.25rem;
+}
+
+.tauhid-footer {
+  padding: 28px 0;
+  background: #49320f;
+  color: #fff4d8;
+  font-size: 0.86rem;
+}
+
+.tauhid-footer p {
+  margin: 4px 0;
+}
+
+.tauhid-footer p + p {
+  color: rgba(255, 244, 216, 0.75);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  .tauhid-page .header-inner {
+    justify-content: flex-start;
+  }
+
+  .tauhid-page .tauhid-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tauhid-page .tauhid-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .subject-switcher {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .subject-link {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .tauhid-page .header-inner {
+    justify-content: space-between;
+  }
+
+  .tauhid-page .tauhid-nav {
+    width: 100%;
+  }
+
+  .tauhid-page .tauhid-nav .nav-link {
+    padding: 7px 12px;
+  }
+
+  .tauhid-hero {
+    padding: 44px 0 36px;
+  }
+
+  .tauhid-geometry {
+    width: 100%;
+    opacity: 0.72;
+  }
+
+  .tauhid-kickers {
+    margin-bottom: 22px;
+  }
+
+  .tauhid-badge {
+    font-size: 0.74rem;
+  }
+
+  .tauhid-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tauhid-stats > div {
+    min-width: 0;
+  }
+
+  .tauhid-stats > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .tauhid-main {
+    padding-top: 30px;
+    padding-bottom: 54px;
+  }
+
+  .tauhid-controls {
+    grid-template-columns: 1fr !important;
+    padding: 14px;
+  }
+
+  .tauhid-search {
+    grid-column: auto !important;
+  }
+
+  .tauhid-toggle-row {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .tauhid-toggle {
+    width: 100%;
+    text-align: center;
+  }
+
+  .tauhid-section-heading,
+  .tauhid-notes-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .tauhid-term-filter {
+    width: 100%;
+  }
+}
