@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#15803d" />
+  <title>Bank Soalan Al-Akhlaq (08/1) | Portal Akademik SMU</title>
+  <link rel="preload" as="image" href="akhlak-banner.jpg" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="akhlak-page">
+  <a href="#main-content" class="skip-link">Langkau ke kandungan utama</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand akhlak-brand" href="akhlak.html" aria-label="Portal Akademik SMU Al-Akhlaq">
+        <span class="brand-badge" aria-hidden="true">SMU • T4</span>
+        <span>
+          <span class="brand-title">Portal Akademik SMU (YIK)</span>
+          <span class="brand-sub">Bank Soalan & Panduan Menjawab Tingkatan 4</span>
+        </span>
+      </a>
+      <nav class="subject-switcher" aria-label="Tukar mata pelajaran">
+        <a class="subject-link" href="index.html">Al-Fiqh <span>06/1</span></a>
+        <a class="subject-link" href="tauhid.html">Al-Tauhid <span>06/2</span></a>
+        <a class="subject-link" href="tafsir.html">Al-Tafsir <span>07/1</span></a>
+        <a class="subject-link" href="hadis.html">Al-Hadith <span>07/2</span></a>
+        <a class="subject-link" href="tarikh.html">Al-Tarikh <span>08/2</span></a>
+        <a class="subject-link" href="nahu-sarf.html">Nahu &amp; Sarf <span>02</span></a>
+        <a class="subject-link active" href="akhlak.html" aria-current="page">Al-Akhlaq <span>08/1</span></a>
+      </nav>
+      <nav class="main-nav akhlak-nav" aria-label="Navigasi Al-Akhlaq">
+        <a href="#akhlak-bank" class="nav-link active" data-panel="bank">Bank Soalan</a>
+        <a href="#akhlak-notes-panel" class="nav-link" data-panel="notes">Nota Ringkas</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero akhlak-hero" aria-labelledby="akhlak-title">
+    <div class="hero-backdrop" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <div class="hero-meta">
+        <span class="pill">Kod Mata Pelajaran: 08/1</span>
+        <span class="pill pill-accent">Sukatan Yayasan Islam Kelantan (YIK)</span>
+      </div>
+      <h1 id="akhlak-title">Al-Akhlaq <span class="arabic-heading" lang="ar" dir="rtl">(الأخلاق)</span></h1>
+      <p class="hero-desc">Himpunan bank soalan dan nota ringkas Al-Akhlaq untuk persediaan peperiksaan Syahadah Al-Rabi'ah Al-Thanawiyah.</p>
+      <div class="hero-stats" aria-label="Ringkasan kandungan">
+        <div class="stat-card"><strong id="akhlak-stat-questions">0</strong><span>Set soalan</span></div>
+        <div class="stat-card"><strong id="akhlak-stat-notes">0</strong><span>Nota ringkas</span></div>
+        <div class="stat-card"><strong>Arab &amp; Melayu</strong><span>Dwibahasa</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container tauhid-main">
+    <section id="akhlak-bank" class="tauhid-panel" aria-labelledby="akhlak-questions-heading">
+      <div class="tauhid-section-heading">
+        <div>
+          <p class="tauhid-overline">Latihan peperiksaan</p>
+          <h2 id="akhlak-questions-heading">Bank Soalan Al-Akhlaq (08/1)</h2>
+          <p>Tapis mengikut tahun dan bahagian, atau cari topik dan kata kunci.</p>
+        </div>
+      </div>
+      <div class="tauhid-controls" role="region" aria-label="Penapis dan kawalan paparan soalan">
+        <label class="tauhid-field">
+          <span>Tahun peperiksaan</span>
+          <select id="akhlak-filter-year">
+            <option value="semua">Semua tahun</option>
+            <option value="2024">SMU 2024</option>
+            <option value="2025">SMU 2025</option>
+            <option value="2026">SMU 2026</option>
+          </select>
+        </label>
+        <label class="tauhid-field">
+          <span>Bahagian kertas</span>
+          <select id="akhlak-filter-section">
+            <option value="semua">Semua bahagian</option>
+            <option value="القسم الأول">القسم الأول · Bahagian 1</option>
+            <option value="القسم الثاني">القسم الثاني · Bahagian 2</option>
+          </select>
+        </label>
+        <label class="tauhid-field tauhid-search">
+          <span>Cari soalan atau topik</span>
+          <input id="akhlak-search" type="search" placeholder="Cari kata kunci..." autocomplete="off" />
+        </label>
+        <div class="tauhid-toggle-row" aria-label="Kawalan paparan">
+          <button type="button" class="tauhid-toggle" id="akhlak-toggle-trans" aria-pressed="true">Sembunyi terjemahan</button>
+          <button type="button" class="tauhid-toggle" id="akhlak-toggle-answers" aria-pressed="false">Papar jawapan</button>
+          <button type="button" class="tauhid-toggle" id="akhlak-toggle-tips" aria-pressed="false">Papar tip peperiksaan</button>
+        </div>
+      </div>
+      <div id="akhlak-questions" class="tauhid-question-list" aria-live="polite"></div>
+    </section>
+
+    <section id="akhlak-notes-panel" class="tauhid-panel" aria-labelledby="akhlak-notes-heading" hidden>
+      <div class="tauhid-section-heading tauhid-notes-heading">
+        <div>
+          <p class="tauhid-overline">Ulang kaji pantas</p>
+          <h2 id="akhlak-notes-heading">Nota Ringkas Al-Akhlaq</h2>
+          <p>Nota teras disusun mengikut penggal untuk rujukan ulang kaji.</p>
+        </div>
+        <label class="tauhid-field tauhid-term-filter">
+          <span>Saringan penggal</span>
+          <select id="akhlak-filter-term">
+            <option value="semua">Semua penggal</option>
+            <option value="Penggal 1">Penggal 1</option>
+            <option value="Semester 2">Semester 2</option>
+          </select>
+        </label>
+      </div>
+      <div id="akhlak-notes" class="tauhid-notes-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="tauhid-footer akhlak-footer">
+    <div class="container">
+      <p><strong>Portal Pembelajaran SMU Tingkatan 4</strong> · Al-Akhlaq (08/1)</p>
+      <p>Soalan dan nota yang disahkan akan dipaparkan di sini sebagai panduan ulang kaji.</p>
+    </div>
+  </footer>
+
+  <script>
+    const akhlakQuestions = [];
+    const akhlakNotes = [];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const byId = id => document.getElementById(id);
+      const questionList = byId('akhlak-questions');
+      const noteList = byId('akhlak-notes');
+      const filterYear = byId('akhlak-filter-year');
+      const filterSection = byId('akhlak-filter-section');
+      const filterTerm = byId('akhlak-filter-term');
+      const search = byId('akhlak-search');
+      const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[char]);
+      let showTranslations = true;
+      let showAnswers = false;
+      let showTips = false;
+
+      function renderQuestions() {
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = akhlakQuestions.filter(question => {
+          const matchesYear = filterYear.value === 'semua' || String(question.tahun) === filterYear.value;
+          const matchesSection = filterSection.value === 'semua' || question.bahagian === filterSection.value;
+          const searchable = [
+            question.tajuk_ms, question.tajuk_ar, question.tip,
+            ...(question.pecahan || []).flatMap(part => [part.soalan_ar, part.soalan_ms, part.jawapan_ar, part.jawapan_ms])
+          ].join(' ').toLocaleLowerCase();
+          return matchesYear && matchesSection && (!query || searchable.includes(query));
+        });
+
+        byId('akhlak-stat-questions').textContent = String(akhlakQuestions.length);
+        if (!filtered.length) {
+          const message = akhlakQuestions.length
+            ? 'Tiada soalan yang sepadan dengan carian atau tapisan ini.'
+            : 'Bank soalan Al-Akhlaq akan dipaparkan di sini apabila kandungan yang disahkan tersedia.';
+          questionList.innerHTML = `<div class="tauhid-empty"><p>${message}</p></div>`;
+          return;
+        }
+
+        questionList.innerHTML = filtered.map(question => `
+          <article class="tauhid-question-card">
+            <header class="tauhid-card-heading">
+              <div>
+                <span class="tauhid-question-meta">SMU ${escapeHtml(question.tahun)} <i aria-hidden="true">·</i> ${escapeHtml(question.bahagian || '')}</span>
+                <h3>${escapeHtml(question.tajuk_ms || question.nombor_ar || 'Soalan')}</h3>
+              </div>
+              ${question.nombor_ar ? `<span class="tauhid-question-number" lang="ar" dir="rtl">${escapeHtml(question.nombor_ar)}</span>` : ''}
+            </header>
+            ${(question.pecahan || []).map(part => `
+              <div class="tauhid-subquestion">
+                <p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.soalan_ar || '')}</p>
+                <p class="tauhid-translation ${showTranslations ? '' : 'is-hidden'}">${escapeHtml(part.soalan_ms || '')}</p>
+                <div class="tauhid-answer ${showAnswers ? '' : 'is-hidden'}">
+                  ${part.jawapan_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.jawapan_ar)}</p>` : ''}
+                  <p>${escapeHtml(part.jawapan_ms || '')}</p>
+                </div>
+              </div>
+            `).join('')}
+            ${question.tip ? `<p class="tauhid-tip ${showTips ? '' : 'is-hidden'}"><strong>Tip peperiksaan:</strong> ${escapeHtml(question.tip)}</p>` : ''}
+          </article>
+        `).join('');
+      }
+
+      function renderNotes() {
+        const selectedTerm = filterTerm.value;
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = akhlakNotes.filter(note => {
+          const matchesTerm = selectedTerm === 'semua' || note.penggal === selectedTerm;
+          const searchable = [note.penggal, note.bab, note.tajuk_ms, note.isi_ar, note.isi_ms].join(' ').toLocaleLowerCase();
+          return matchesTerm && (!query || searchable.includes(query));
+        });
+
+        byId('akhlak-stat-notes').textContent = String(akhlakNotes.length);
+        if (!filtered.length) {
+          const message = akhlakNotes.length
+            ? 'Tiada nota yang sepadan dengan carian atau saringan ini.'
+            : 'Nota ringkas Al-Akhlaq akan dipaparkan di sini apabila kandungan yang disahkan tersedia.';
+          noteList.innerHTML = `<div class="tauhid-empty"><p>${message}</p></div>`;
+          return;
+        }
+
+        noteList.innerHTML = filtered.map(note => `
+          <article class="tauhid-note-card">
+            <span class="tauhid-note-meta">${escapeHtml(note.penggal || '')} · ${escapeHtml(note.bab || '')}</span>
+            <h3>${escapeHtml(note.tajuk_ms || '')}</h3>
+            ${note.isi_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(note.isi_ar)}</p>` : ''}
+            <p>${escapeHtml(note.isi_ms || '')}</p>
+          </article>
+        `).join('');
+      }
+
+      document.querySelectorAll('.akhlak-nav [data-panel]').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          const target = link.dataset.panel;
+          document.querySelectorAll('.akhlak-nav [data-panel]').forEach(item => item.classList.toggle('active', item === link));
+          byId('akhlak-bank').hidden = target !== 'bank';
+          byId('akhlak-notes-panel').hidden = target !== 'notes';
+        });
+      });
+
+      filterYear.addEventListener('change', renderQuestions);
+      filterSection.addEventListener('change', renderQuestions);
+      filterTerm.addEventListener('change', renderNotes);
+      search.addEventListener('input', () => {
+        renderQuestions();
+        renderNotes();
+      });
+
+      function wireToggle(id, label, getState, setState, visibleText, hiddenText) {
+        const button = byId(id);
+        button.addEventListener('click', () => {
+          setState(!getState());
+          button.setAttribute('aria-pressed', String(getState()));
+          button.textContent = getState() ? hiddenText : visibleText;
+          renderQuestions();
+        });
+        button.textContent = getState() ? hiddenText : visibleText;
+        button.setAttribute('aria-label', label);
+      }
+
+      wireToggle('akhlak-toggle-trans', 'Togol terjemahan Melayu', () => showTranslations, value => { showTranslations = value; }, 'Papar terjemahan', 'Sembunyi terjemahan');
+      wireToggle('akhlak-toggle-answers', 'Togol jawapan', () => showAnswers, value => { showAnswers = value; }, 'Papar jawapan', 'Sembunyi jawapan');
+      wireToggle('akhlak-toggle-tips', 'Togol tip peperiksaan', () => showTips, value => { showTips = value; }, 'Papar tip peperiksaan', 'Sembunyi tip peperiksaan');
+
+      renderQuestions();
+      renderNotes();
+    });
+  </script>
+</body>
+</html>

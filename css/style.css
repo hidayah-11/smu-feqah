@@ -563,6 +563,209 @@ body {
   }
 }
 
+/* Al-Akhlaq fresh mint and sage green theme */
+.akhlak-page {
+  --akhlak-green: #15803d;
+  --akhlak-emerald: #059669;
+  --akhlak-mint: #ecfdf5;
+  --akhlak-ink: #173b2b;
+  --akhlak-muted: #547363;
+  --akhlak-line: #cce8d8;
+  --tauhid-ink: var(--akhlak-ink);
+  --tauhid-muted: var(--akhlak-muted);
+  --tauhid-amber: var(--akhlak-green);
+  --tauhid-amber-dark: #166534;
+  --tauhid-gold: #b88a32;
+  --tauhid-gold-light: #f3dfa9;
+  --tauhid-ivory: #f8fffb;
+  --tauhid-paper: var(--akhlak-mint);
+  --tauhid-line: var(--akhlak-line);
+  background: linear-gradient(180deg, #e6f8ee 0%, #f7fdf9 420px);
+  color: var(--akhlak-ink);
+}
+
+.akhlak-page .site-header {
+  background: rgba(248, 255, 251, 0.96);
+  border-color: var(--akhlak-line);
+}
+
+.akhlak-brand {
+  text-decoration: none;
+}
+
+.akhlak-page .brand-badge,
+.akhlak-page .subject-link.active,
+.akhlak-page .subject-link[aria-current="page"],
+.akhlak-nav .nav-link.active {
+  background: linear-gradient(135deg, #166534, var(--akhlak-emerald));
+  color: #fff;
+}
+
+.akhlak-page .brand-title,
+.akhlak-page .tauhid-overline,
+.akhlak-page .tauhid-section-heading h2 {
+  color: #166534;
+}
+
+.akhlak-page .brand-sub {
+  color: var(--akhlak-muted);
+}
+
+.akhlak-page .subject-switcher {
+  border-color: var(--akhlak-line);
+  background: rgba(5, 150, 105, 0.07);
+}
+
+.akhlak-page .subject-link:hover,
+.akhlak-page .subject-link:focus-visible,
+.akhlak-nav .nav-link:hover {
+  background: #d9f4e5;
+  color: #14532d;
+}
+
+.akhlak-page .subject-link:focus-visible,
+.akhlak-page .subject-switcher:focus-within,
+.akhlak-page .tauhid-toggle:focus-visible {
+  outline-color: rgba(5, 150, 105, 0.4);
+}
+
+.akhlak-nav .nav-link {
+  color: var(--akhlak-muted);
+}
+
+.akhlak-hero {
+  background:
+    linear-gradient(120deg, rgba(167, 243, 208, 0.17), transparent 48%),
+    linear-gradient(120deg, #14532d 0%, #15803d 50%, #059669 100%);
+  color: #fff;
+}
+
+.akhlak-page .hero-backdrop {
+  background-image: url("../akhlak-banner.jpg");
+  background-position: center 38%;
+  filter: brightness(0.78) contrast(1.08) saturate(0.92);
+}
+
+.akhlak-hero::after {
+  background:
+    linear-gradient(90deg, #14532d 0%, #166534 34%, rgba(21, 128, 61, 0.96) 48%, rgba(5, 150, 105, 0.65) 70%, rgba(5, 150, 105, 0.3) 100%),
+    linear-gradient(115deg, rgba(167, 243, 208, 0.2), transparent 48%);
+}
+
+.akhlak-page .arabic-heading {
+  color: #f3dfa9;
+}
+
+.akhlak-page .hero-stats .stat-card {
+  background: rgba(11, 64, 37, 0.72);
+}
+
+.akhlak-page .pill-accent {
+  background: rgba(243, 223, 169, 0.15);
+  border-color: rgba(243, 223, 169, 0.44);
+  color: #f3dfa9;
+}
+
+.akhlak-page .tauhid-controls {
+  border-color: var(--akhlak-line);
+  box-shadow: 0 8px 24px rgba(20, 83, 45, 0.07);
+}
+
+.akhlak-page .tauhid-toggle[aria-pressed="true"] {
+  border-color: #15803d;
+  background: #15803d;
+  color: #fff;
+}
+
+.akhlak-page .tauhid-card-heading,
+.akhlak-page .tauhid-note-card .tauhid-arabic {
+  border-color: var(--akhlak-line);
+}
+
+.akhlak-page .tauhid-question-number {
+  border-color: var(--akhlak-line);
+  background: #e6f8ee;
+}
+
+.akhlak-page .tauhid-tip {
+  border-color: #b8dfc7;
+  background: #effbf4;
+  color: #315b40;
+}
+
+.akhlak-page .tauhid-note-meta {
+  background: #d9f4e5;
+  color: #166534;
+}
+
+.akhlak-page .tauhid-question-card,
+.akhlak-page .tauhid-note-card,
+.akhlak-page .tauhid-empty {
+  border-color: var(--akhlak-line);
+  background: #f8fffb;
+  box-shadow: 0 8px 24px rgba(20, 83, 45, 0.06);
+}
+
+.akhlak-page .tauhid-empty {
+  background: rgba(248, 255, 251, 0.86);
+  color: var(--akhlak-muted);
+}
+
+.akhlak-footer {
+  padding: 28px 0;
+  background: #14532d;
+  color: #f8fffb;
+}
+
+.akhlak-footer p {
+  margin: 0;
+}
+
+.akhlak-footer p + p {
+  margin-top: 6px;
+  color: rgba(248, 255, 251, 0.78);
+}
+
+@media (max-width: 900px) {
+  .akhlak-page .header-inner {
+    justify-content: flex-start;
+  }
+
+  .akhlak-page .tauhid-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .akhlak-page .tauhid-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .akhlak-page .subject-switcher,
+  .akhlak-page .akhlak-nav {
+    width: 100%;
+  }
+
+  .akhlak-page .akhlak-nav .nav-link {
+    padding: 7px 12px;
+  }
+
+  .akhlak-hero {
+    padding: 40px 0 32px;
+  }
+
+  .akhlak-hero::after {
+    background:
+      linear-gradient(90deg, #14532d 0%, rgba(20, 83, 45, 0.97) 34%, rgba(21, 128, 61, 0.88) 66%, rgba(5, 150, 105, 0.68) 100%),
+      linear-gradient(115deg, rgba(167, 243, 208, 0.17), transparent 52%);
+  }
+
+  .akhlak-page .hero-backdrop {
+    inset-inline-start: 22%;
+    background-position: center 42%;
+  }
+}
+
 /* Subject switcher */
 .subject-switcher {
   display: flex;
