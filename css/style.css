@@ -1118,10 +1118,12 @@ body {
     order: 3;
     width: 100%;
     justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 16px;
   }
 
   .subject-link {
-    flex: 1;
+    flex: 1 1 calc(50% - 4px);
     justify-content: center;
   }
 
@@ -1450,6 +1452,271 @@ body {
   }
 
   .tafsir-page .hero-backdrop {
+    inset-inline-start: 22%;
+    background-position: center 42%;
+  }
+}
+
+/* Al-Hadith royal sapphire blue theme */
+.hadis-page {
+  --tauhid-ink: #1d2b41;
+  --tauhid-muted: #63748b;
+  --tauhid-amber: #3266a0;
+  --tauhid-amber-dark: #14365e;
+  --tauhid-gold: #d3b46e;
+  --tauhid-gold-light: #eee0b7;
+  --tauhid-ivory: #f9fbff;
+  --tauhid-paper: #edf3fa;
+  --tauhid-line: #d9e3f0;
+  background: linear-gradient(180deg, #edf4fc 0%, #fbfdff 420px);
+  color: var(--tauhid-ink);
+}
+
+.hadis-page .site-header {
+  background: rgba(249, 251, 255, 0.94);
+  border-color: var(--tauhid-line);
+}
+
+.hadis-page .brand {
+  text-decoration: none;
+}
+
+.hadis-page .brand-badge {
+  background: linear-gradient(135deg, #14365e, #3266a0);
+}
+
+.hadis-page .brand-title {
+  color: #14365e;
+}
+
+.hadis-page .brand-sub {
+  color: var(--tauhid-muted);
+}
+
+.hadis-page .subject-switcher {
+  border-color: #cfdaea;
+  background: rgba(38, 89, 151, 0.06);
+}
+
+.hadis-page .subject-link:hover,
+.hadis-page .subject-link:focus-visible {
+  background: #e5eef9;
+  color: #14365e;
+}
+
+.hadis-page .subject-link.active,
+.hadis-page .subject-link[aria-current="page"] {
+  background: linear-gradient(135deg, #14365e, #3266a0);
+  color: #fff;
+}
+
+.hadis-page .subject-link:focus-visible,
+.hadis-page .subject-switcher:focus-within {
+  outline-color: rgba(50, 102, 160, 0.4);
+}
+
+.hadis-page .hadis-nav .nav-link {
+  color: var(--tauhid-muted);
+}
+
+.hadis-page .hadis-nav .nav-link:hover {
+  background: #e5eef9;
+  color: #14365e;
+}
+
+.hadis-page .hadis-nav .nav-link.active {
+  background: #14365e;
+  color: #f9fbff;
+}
+
+.hadis-hero {
+  background:
+    linear-gradient(120deg, rgba(173, 132, 49, 0.18), transparent 48%),
+    linear-gradient(120deg, #102746 0%, #174477 72%, #225b98 100%);
+}
+
+.hadis-page .hero-backdrop {
+  background-image: url("../hadis-banner.jpg");
+  background-position: center 38%;
+  filter: brightness(0.76) contrast(1.08) saturate(0.9);
+}
+
+.hadis-hero::after {
+  background:
+    linear-gradient(90deg, #102746 0%, #15365d 34%, rgba(21, 54, 93, 0.96) 48%, rgba(21, 54, 93, 0.62) 70%, rgba(21, 54, 93, 0.28) 100%),
+    linear-gradient(115deg, rgba(173, 132, 49, 0.22), transparent 48%);
+}
+
+.hadis-page .hero-stats .stat-card {
+  background: rgba(12, 34, 62, 0.68);
+}
+
+.hadis-page .tauhid-overline {
+  color: #3266a0;
+}
+
+.hadis-page .tauhid-section-heading h2 {
+  color: #14365e;
+}
+
+.hadis-page .tauhid-section-heading p:not(.tauhid-overline) {
+  color: #63748b;
+}
+
+.hadis-page .tauhid-controls {
+  border-color: #d9e3f0;
+  background: rgba(249, 251, 255, 0.92);
+  box-shadow: 0 8px 24px rgba(31, 65, 108, 0.06);
+}
+
+.hadis-page .tauhid-field {
+  color: #1d2b41;
+}
+
+.hadis-page .tauhid-field select,
+.hadis-page .tauhid-field input {
+  border-color: #cbd9ea;
+  background: #fff;
+  color: #1d2b41;
+}
+
+.hadis-page .tauhid-field select:focus-visible,
+.hadis-page .tauhid-field input:focus-visible,
+.hadis-page .tauhid-toggle:focus-visible {
+  outline-color: rgba(50, 102, 160, 0.35);
+}
+
+.hadis-page .tauhid-toggle {
+  border-color: #c5d5e8;
+  background: #f7faff;
+  color: #14365e;
+}
+
+.hadis-page .tauhid-toggle:hover {
+  border-color: #3266a0;
+  background: #eaf2fc;
+}
+
+.hadis-page .tauhid-toggle[aria-pressed="true"] {
+  border-color: #14365e;
+  background: #14365e;
+  color: #fff;
+}
+
+.hadis-page .tauhid-question-card,
+.hadis-page .tauhid-note-card,
+.hadis-page .tauhid-empty {
+  border-color: #d9e3f0;
+  background: #f9fbff;
+  box-shadow: 0 8px 24px rgba(31, 65, 108, 0.055);
+}
+
+.hadis-page .tauhid-card-heading {
+  border-color: #e5edf7;
+}
+
+.hadis-page .tauhid-question-meta,
+.hadis-page .tauhid-note-meta {
+  color: #3266a0;
+}
+
+.hadis-page .tauhid-question-meta i {
+  color: #9cacc1;
+}
+
+.hadis-page .tauhid-card-heading h3,
+.hadis-page .tauhid-note-card h3 {
+  color: #14365e;
+}
+
+.hadis-page .tauhid-question-number {
+  border-color: #d0deef;
+  background: #edf3fa;
+  color: #14365e;
+}
+
+.hadis-page .tauhid-subquestion {
+  border-color: #e8eef6;
+}
+
+.hadis-page .tauhid-arabic {
+  color: #233a58;
+}
+
+.hadis-page .tauhid-translation,
+.hadis-page .tauhid-answer,
+.hadis-page .tauhid-note-card > p:not(.tauhid-arabic) {
+  color: #63748b;
+}
+
+.hadis-page .tauhid-answer {
+  border-inline-start-color: #d3b46e;
+  background: #edf3fa;
+  color: #1d2b41;
+}
+
+.hadis-page .tauhid-tip {
+  border-color: #e7d8b5;
+  background: #fbf7ec;
+  color: #4a3b1e;
+}
+
+.hadis-page .tauhid-empty {
+  background: rgba(249, 251, 255, 0.82);
+  color: #63748b;
+}
+
+.hadis-page .tauhid-note-meta {
+  background: #edf3fa;
+}
+
+.hadis-page .tauhid-note-card .tauhid-arabic {
+  border-color: #e5edf7;
+}
+
+.hadis-footer {
+  background: #102746;
+  color: #f9fbff;
+}
+
+.hadis-footer p + p {
+  color: rgba(239, 245, 253, 0.76);
+}
+
+@media (max-width: 900px) {
+  .hadis-page .header-inner {
+    justify-content: flex-start;
+  }
+
+  .hadis-page .tauhid-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hadis-page .tauhid-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .hadis-page .hadis-nav {
+    width: 100%;
+  }
+
+  .hadis-page .hadis-nav .nav-link {
+    padding: 7px 12px;
+  }
+
+  .hadis-hero {
+    padding: 40px 0 32px;
+  }
+
+  .hadis-hero::after {
+    background:
+      linear-gradient(90deg, #102746 0%, rgba(16, 39, 70, 0.97) 34%, rgba(16, 39, 70, 0.86) 66%, rgba(16, 39, 70, 0.66) 100%),
+      linear-gradient(115deg, rgba(173, 132, 49, 0.2), transparent 52%);
+  }
+
+  .hadis-page .hero-backdrop {
     inset-inline-start: 22%;
     background-position: center 42%;
   }
