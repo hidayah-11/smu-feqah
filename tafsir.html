@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#38204f" />
+  <title>Bank Soalan Al-Tafsir (07/1) | Portal Akademik SMU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="tafsir-page">
+  <a href="#main-content" class="skip-link">Langkau ke kandungan utama</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand tafsir-brand" href="tafsir.html" aria-label="Portal Akademik SMU Al-Tafsir">
+        <span class="brand-badge" aria-hidden="true">SMU • T4</span>
+        <span>
+          <span class="brand-title">Portal Akademik SMU (YIK)</span>
+          <span class="brand-sub">Bank Soalan & Panduan Menjawab Tingkatan 4</span>
+        </span>
+      </a>
+      <nav class="subject-switcher" aria-label="Tukar mata pelajaran">
+        <a class="subject-link" href="index.html">Al-Fiqh <span>06/1</span></a>
+        <a class="subject-link" href="tauhid.html">Al-Tauhid <span>06/2</span></a>
+        <a class="subject-link active" href="tafsir.html" aria-current="page">Al-Tafsir <span>07/1</span></a>
+      </nav>
+      <nav class="main-nav tauhid-nav tafsir-nav" aria-label="Navigasi Al-Tafsir">
+        <a href="#tafsir-bank" class="nav-link active" data-panel="bank">Bank Soalan</a>
+        <a href="#tafsir-notes-panel" class="nav-link" data-panel="notes">Nota Ringkas</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="tauhid-hero tafsir-hero" aria-labelledby="tafsir-title">
+    <svg class="tauhid-geometry tafsir-geometry" viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="tafsir-octagon-pattern" width="72" height="72" patternUnits="userSpaceOnUse">
+          <path d="M36 5 49 10 62 23 67 36 62 49 49 62 36 67 23 62 10 49 5 36 10 23 23 10Z" fill="none" stroke="currentColor" stroke-width="1" />
+          <path d="M36 15 51 36 36 57 21 36Z" fill="none" stroke="currentColor" stroke-width="1" />
+          <circle cx="36" cy="36" r="2" fill="currentColor" />
+        </pattern>
+        <radialGradient id="tafsir-glow"><stop stop-color="#f2d8ff" stop-opacity=".36" /><stop offset="1" stop-color="#f2d8ff" stop-opacity="0" /></radialGradient>
+        <filter id="tafsir-soft-glow" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="9" /></filter>
+      </defs>
+      <rect width="360" height="180" fill="url(#tafsir-octagon-pattern)" />
+      <ellipse cx="265" cy="130" rx="100" ry="48" fill="url(#tafsir-glow)" filter="url(#tafsir-soft-glow)" />
+    </svg>
+    <svg class="tafsir-quran-art" viewBox="0 0 520 340" role="img" aria-labelledby="quran-art-title quran-art-desc">
+      <title id="quran-art-title">Ilustrasi al-Quran terbuka</title>
+      <desc id="quran-art-desc">Al-Quran terbuka di atas rehal, dikelilingi cahaya lembut dan motif geometri Islam.</desc>
+      <defs>
+        <radialGradient id="quran-halo"><stop stop-color="#e6c6ff" stop-opacity=".4" /><stop offset="1" stop-color="#e6c6ff" stop-opacity="0" /></radialGradient>
+        <linearGradient id="quran-page" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf7" /><stop offset="1" stop-color="#e6dcf3" /></linearGradient>
+        <linearGradient id="quran-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5c27b" /><stop offset="1" stop-color="#a5773b" /></linearGradient>
+        <filter id="quran-blur"><feGaussianBlur stdDeviation="10" /></filter>
+      </defs>
+      <ellipse cx="270" cy="180" rx="190" ry="130" fill="url(#quran-halo)" filter="url(#quran-blur)" />
+      <g fill="none" stroke="#e9d8fa" stroke-opacity=".5" stroke-width="1.5">
+        <path d="m401 52 16 16-16 16-16-16zM401 44v32M385 60h32M456 130l12 12-12 12-12-12zM456 124v24M444 136h24M118 91l10 10-10 10-10-10zM118 85v22M107 96h22" />
+        <circle cx="401" cy="68" r="26" /><circle cx="456" cy="142" r="20" /><circle cx="118" cy="101" r="18" />
+      </g>
+      <g stroke="#d8c49b" stroke-width="2" stroke-linejoin="round">
+        <path d="M250 252 125 216q-12-4-12-17V92q0-12 14-8l123 38z" fill="url(#quran-page)" />
+        <path d="m250 252 125-36q12-4 12-17V92q0-12-14-8l-123 38z" fill="url(#quran-page)" />
+        <path d="M250 252V122" fill="none" stroke="#c1a975" stroke-width="3" />
+        <path d="M129 111 226 140M129 128l97 29M129 145l97 29M129 162l97 29M129 179l97 29M371 111l-97 29M371 128l-97 29M371 145l-97 29M371 162l-97 29M371 179l-97 29" fill="none" stroke="#a993b5" stroke-linecap="round" stroke-width="2" opacity=".8" />
+        <path d="m116 220 134 44 134-44-11 19-123 43-123-43z" fill="url(#quran-cover)" />
+        <path d="m183 264 67 28 67-28-67 58z" fill="#79552e" stroke="#d9bd7a" />
+        <path d="M173 282 250 314l77-32" fill="none" stroke="#eedba7" stroke-width="3" />
+        <path d="M189 246 250 267l61-21" fill="none" stroke="#f8eac4" stroke-width="2" />
+      </g>
+      <path d="M250 87v25m-10-13 10-15 10 15" fill="none" stroke="#f1d89b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" opacity=".8" />
+    </svg>
+    <div class="container tauhid-hero-content">
+      <div class="tauhid-kickers">
+        <span class="tauhid-badge tafsir-badge">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 21 8 29 8 29 16 24 21 24 29 16 29 11 24 3 24 3 16 8 11 8 3Z" /><path d="M16 7 25 16 16 25 7 16Z" /></svg>
+          Kod Mata Pelajaran: 07/1
+        </span>
+        <span class="tauhid-badge tauhid-badge-soft tafsir-badge-soft">Sukatan Yayasan Islam Kelantan (YIK)</span>
+      </div>
+      <p class="tauhid-eyebrow tafsir-eyebrow">Portal Ulang Kaji SMU Tingkatan 4</p>
+      <h1 id="tafsir-title">Al-Tafsir <span lang="ar" dir="rtl">(التفسير)</span></h1>
+      <p class="tauhid-lead tafsir-lead">Menyelami makna ayat al-Quran melalui tafsir, kosa kata, keindahan balaghah, dan pengajaran surah.</p>
+      <div class="tauhid-stats tafsir-stats" aria-label="Ringkasan kandungan">
+        <div><strong id="tafsir-stat-questions">0</strong><span>Set soalan</span></div>
+        <div><strong>SMU 2026</strong><span>Bahagian 1 & 2</span></div>
+        <div><strong>Arab & Melayu</strong><span>Dwibahasa</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container tauhid-main tafsir-main">
+    <section id="tafsir-bank" class="tauhid-panel" aria-labelledby="tafsir-questions-heading">
+      <div class="tauhid-section-heading">
+        <div>
+          <p class="tauhid-overline">Latihan peperiksaan</p>
+          <h2 id="tafsir-questions-heading">Bank Soalan Al-Tafsir (07/1)</h2>
+          <p>Tapis mengikut tahun dan bahagian, atau cari surah, kosa kata, dan kata kunci.</p>
+        </div>
+      </div>
+      <div class="tauhid-controls" role="region" aria-label="Penapis dan kawalan paparan soalan">
+        <label class="tauhid-field">
+          <span>Tahun peperiksaan</span>
+          <select id="tafsir-filter-year">
+            <option value="semua">Semua tahun</option>
+            <option value="2024">SMU 2024</option>
+            <option value="2025">SMU 2025</option>
+            <option value="2026">SMU 2026</option>
+          </select>
+        </label>
+        <label class="tauhid-field">
+          <span>Bahagian kertas</span>
+          <select id="tafsir-filter-section">
+            <option value="semua">Semua bahagian</option>
+            <option value="القسم الأول">القسم الأول · Bahagian 1</option>
+            <option value="القسم الثاني">القسم الثاني · Bahagian 2</option>
+          </select>
+        </label>
+        <label class="tauhid-field tauhid-search">
+          <span>Cari soalan atau surah</span>
+          <input id="tafsir-search" type="search" placeholder="Contoh: التكوير, balaghah, kiamat..." autocomplete="off" />
+        </label>
+        <div class="tauhid-toggle-row" aria-label="Kawalan paparan">
+          <button type="button" class="tauhid-toggle" id="tafsir-toggle-trans" aria-pressed="true">Sembunyi terjemahan</button>
+          <button type="button" class="tauhid-toggle" id="tafsir-toggle-answers" aria-pressed="false">Papar jawapan</button>
+          <button type="button" class="tauhid-toggle" id="tafsir-toggle-tips" aria-pressed="false">Papar tip peperiksaan</button>
+        </div>
+      </div>
+      <div id="tafsir-questions" class="tauhid-question-list" aria-live="polite"></div>
+    </section>
+
+    <section id="tafsir-notes-panel" class="tauhid-panel" aria-labelledby="tafsir-notes-heading" hidden>
+      <div class="tauhid-section-heading tauhid-notes-heading">
+        <div>
+          <p class="tauhid-overline">Ulang kaji pantas</p>
+          <h2 id="tafsir-notes-heading">Nota Ringkas Al-Tafsir</h2>
+          <p>Intipati surah, tema utama, dan pengajaran untuk ulang kaji.</p>
+        </div>
+        <label class="tauhid-field tauhid-term-filter">
+          <span>Saringan penggal</span>
+          <select id="tafsir-filter-term">
+            <option value="semua">Semua penggal</option>
+            <option value="Penggal 1">Penggal 1</option>
+            <option value="Semester 2">Semester 2</option>
+          </select>
+        </label>
+      </div>
+      <div id="tafsir-notes" class="tauhid-notes-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="tauhid-footer tafsir-footer">
+    <div class="container">
+      <p><strong>Portal Pembelajaran SMU Tingkatan 4</strong> · Al-Tafsir (07/1)</p>
+      <p>Nota dan cadangan jawapan disediakan sebagai panduan ulang kaji.</p>
+    </div>
+  </footer>
+
+  <script>
+    const tafsirQuestions = [
+      {
+        "tahun": 2026, "bahagian": "القسم الأول", "nombor_ar": "السؤال الأول", "tajuk_ar": "سورة التكوير (١ - ١٤)", "tajuk_ms": "Surah Al-Takwir (Ayat 1–14)",
+        "tip": "Perhatikan istilah Balaghah: (بِأَيِّ ذَنْبٍ قُتِلَتْ) ialah اِسْتِفْهَامٌ تَقْرِيرِيٌّ (pertanyaan untuk menegaskan kesalahan pembunuh bayi perempuan).",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( كُوِّرَتْ - الْعِشَارُ - أُزْلِفَتْ )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( كُوِّرَتْ - الْعِشَارُ - أُزْلِفَتْ )", "jawapan_ar": "كُوِّرَتْ: ذُهِبَ بِضَوْئِهَا. الْعِشَارُ: النُّوقُ الْحَوَامِلُ (فِي الشَّهْرِ الْعَاشِرِ). أُزْلِفَتْ: قُرِّبَتْ مِنَ الْمُتَّقِينَ.", "jawapan_ms": "كُوِّرَتْ: Dilingkari cahayanya lalu hilang lenyap. الْعِشَارُ: Unta-unta bunting (10 bulan). أُزْلِفَتْ: Didekatkan kepada orang-orang bertakwa." },
+          { "soalan_ar": "ب) ١- مَا الْمُرَادُ بِـ 'الصُّحُفُ' فِي قَوْلِ اللهِ تَعَالَى: ﴿وَإِذَا الصُّحُفُ نُشِرَتْ﴾؟ ٢- مَا السِّرُّ الْبَلاَغِيُّ فِي قَوْلِهِ تَعَالَى: ﴿بِأَيِّ ذَنْبٍ قُتِلَتْ﴾؟", "soalan_ms": "b) 1- Apakah maksud 'al-Suhuf'? 2- Apakah rahsia balaghah pada ayat 'bi ayyi dhanbin qutilat'?", "jawapan_ar": "١- صُحُفُ الأَعْمَالِ تُطْوَى عِنْدَ الْمَوْتِ وَتُنْشَرُ يَوْمَ الْقِيَامَةِ. ٢- اِسْتِفْهَامٌ تَقْرِيرِيٌّ.", "jawapan_ms": "1- Buku catatan amalan yang ditutup ketika mati dan dibentangkan pada hari kiamat. 2- Istifham taqriri (pertanyaan penegasan)." },
+          { "soalan_ar": "ج) فَسِّرْ قَوْلَ اللهِ تَعَالَى: ﴿وَإِذَا الْجِبَالُ سُيِّرَتْ﴾.", "soalan_ms": "c) Tafsirkan firman Allah Taala: 'Wa idha al-jibalu suyyirat'.", "jawapan_ar": "سُيِّرَتْ عَنْ وَجْهِ الأَرْضِ وَأُبْعِدَتْ، أَوْ سُيِّرَتْ فِي الْجَوِّ تَسْيِيرَ السَّحَابِ.", "jawapan_ms": "Gunung-ganang diterbangkan dan dijauhkan dari muka bumi, atau dijalankan di udara seperti perjalanan awan." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- تَصْوِيرُ هَوْلِ يَوْمِ الْقِيَامَةِ وَبَيَانُ عَلاَمَاتِهَا. ٢- وُجُوبُ الإِيمَانِ بِيَوْمِ الْقِيَامَةِ وَالاِسْتِعْدَادُ لَهُ بِالْعَمَلِ الصَّالِحِ.", "jawapan_ms": "1- Menggambarkan huru-hara hari kiamat dan tanda-tandanya. 2- Wajib beriman dengan hari kiamat dan bersedia dengan amal soleh." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الأول", "nombor_ar": "السؤال الثاني", "tajuk_ar": "سورة الأعلى (٩ - ١٩)", "tajuk_ms": "Surah Al-A'la (Ayat 9–19)",
+        "tip": "Bezakan antara طِبَاق (berlawanan dua perkataan) dan مُقَابَلَة (berlawanan dua ayat/frasa berturutan seperti ayat 10 dan 11).",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( سَيَذَّكَّرُ - يَتَجَنَّبُهَا - أَبْقَى )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( سَيَذَّكَّرُ - يَتَجَنَّبُهَا - أَبْقَى )", "jawapan_ar": "سَيَذَّكَّرُ: سَيَتَّعِظُ وَيَقْبَلُ التَّذْكِرَةَ. يَتَجَنَّبُهَا: يَبْتَعِدُ عَنْهَا وَيَتْرُكُهَا. أَبْقَى: أَدْوَمُ.", "jawapan_ms": "سَيَذَّكَّرُ: Akan menerima nasihat dan peringatan. يَتَجَنَّبُهَا: Menjauhinya dan meninggalkannya. أَبْقَى: Lebih kekal abadi." },
+          { "soalan_ar": "ب) ١- مَا مَفْهُومُ الآيَةِ: ﴿مَن تَزَكَّى﴾؟ ٢- مَا السِّرُّ الْبَلاَغِيُّ فِي قَوْلِهِ: ﴿سَيَذَّكَّرُ مَن يَخْشَى * وَيَتَجَنَّبُهَا الأَشْقَى﴾؟", "soalan_ms": "b) 1- Apakah maksud 'man tazakka'? 2- Apakah rahsia balaghah pada ayat 10–11 tersebut?", "jawapan_ar": "١- تَطَهَّرَ لِلصَّلاَةِ أَوْ أَدَّى الزَّكَاةَ (تَطَهَّرَ مِنَ الشِّرْكِ وَالْمَعَاصِي). ٢- مُقَابَلَةٌ.", "jawapan_ms": "1- Membersihkan diri untuk solat atau menunaikan zakat (menyucikan jiwa daripada syirik dan maksiat). 2- Muqabalah (pertentangan dua ayat berlawanan)." },
+          { "soalan_ar": "ج) فَسِّرْ قَوْلَ اللهِ تَعَالَى: ﴿بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا﴾.", "soalan_ms": "c) Tafsirkan firman Allah Taala: 'Bal tu'thiruna al-hayata al-dunya'.", "jawapan_ar": "تُقَدِّمُونَ الْحَيَاةَ الدُّنْيَا عَلَى الآخِرَةِ؛ فَلاَ تَفْعَلُونَ مَا بِهِ تُفْلِحُونَ، وَالْمُخَاطَبُ بِهِ الْكَافِرُونَ.", "jawapan_ms": "Bahkan kamu mengutamakan kehidupan dunia berbanding akhirat sehingga tidak melakukan perkara yang menjayakan kamu (ditujukan kepada orang kafir)." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- الْمَوْعِظَةُ بِالْقُرْءَانِ وَاجِبَةٌ سَوَاءٌ انْتَفَعَ بِهَا أَمْ لاَ. ٢- يَنْتَفِعُ بِالذِّكْرَى أَهْلُ الإِيمَانِ وَيُعْرِضُ عَنْهَا أَهْلُ الْكُفْرِ.", "jawapan_ms": "1- Memberi peringatan dengan al-Quran adalah wajib sama ada diterima atau tidak. 2- Orang beriman mengambil manfaat peringatan manakala orang ingkar menolaknya." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الأول", "nombor_ar": "السؤال الثالث", "tajuk_ar": "سورة الضحى (١ - ١١)", "tajuk_ms": "Surah Al-Dhuha (Ayat 1–11)",
+        "tip": "Surah al-Dhuha ialah surah Makkiyyah dan mempunyai 11 ayat. Jangan keliru antara تَقْهَر (menzalimi anak yatim) dan تَنْهَر (menengking peminta).",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( الضُّحَى - وَدَّعَكَ - تَنْهَرْ )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( الضُّحَى - وَدَّعَكَ - تَنْهَرْ )", "jawapan_ar": "الضُّحَى: وَقْتُ الضُّحَى. وَدَّعَكَ: تَرَكَكَ. تَنْهَرْ: تَزْجُرْ.", "jawapan_ms": "الضُّحَى: Waktu dhuha. وَدَّعَكَ: Meninggalkanmu. تَنْهَرْ: Menengking / mengherdik." },
+          { "soalan_ar": "ب) ١- أَهَذِهِ السُّورَةُ مَكِّيَّةٌ أَمْ مَدَنِيَّةٌ؟ ٢- مَا الْمُرَادُ بِـ ﴿سَجَى﴾؟", "soalan_ms": "b) 1- Adakah surah ini Makkiyyah atau Madaniyyah? 2- Apakah maksud 'saja'?", "jawapan_ar": "١- هَذِهِ السُّورَةُ مَكِّيَّةٌ. ٢- سَكَنَ وَاشْتَدَّ ظَلاَمُهُ.", "jawapan_ms": "1- Surah Makkiyyah. 2- Tenang sunyi dan pekat malamnya." },
+          { "soalan_ar": "ج) فَسِّرْ قَوْلَ اللهِ تَعَالَى: ﴿وَلَلآخِرَةُ خَيْرٌ لَّكَ مِنَ الأُولَى﴾.", "soalan_ms": "c) Tafsirkan firman Allah Taala: 'Wa lal-akhiratu khayrun laka min al-ula'.", "jawapan_ar": "أَعَدَّ اللهُ لَكَ فِي الآخِرَةِ مِنَ الْمَقَامِ الْمَحْمُودِ وَالثَّوَابِ خَيْرًا لَكَ مِنَ الدُّنْيَا.", "jawapan_ms": "Allah menyediakan untukmu di akhirat kedudukan yang terpuji (Maqam Mahmud) dan pahala yang jauh lebih baik daripada dunia." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- تَبْشِيرُ اللهِ نَبِيَّهُ بِالنَّصْرِ فِي الدُّنْيَا وَالْمَقَامِ الْمَحْمُودِ فِي الآخِرَةِ. ٢- الإِحْسَانُ إِلَى الْيَتِيمِ وَالسَّائِلِ وَالتَّحَدُّثُ بِنِعَمِ اللهِ.", "jawapan_ms": "1- Berita gembira kemenangan untuk Nabi ﷺ di dunia dan akhirat. 2- Berbuat baik kepada anak yatim serta peminta dan menzahirkan syukur atas nikmat Allah." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الأول", "nombor_ar": "السؤال الرابع", "tajuk_ar": "سورة التين (١ - ٨)", "tajuk_ms": "Surah Al-Tin (Ayat 1–8)",
+        "tip": "Rahsia balaghah pada ﴿أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ﴾ ialah اِسْتِفْهَامٌ تَقْرِيرِيٌّ.",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( سِينِينَ - هَذَا الْبَلَدِ - تَقْوِيمٍ )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( سِينِينَ - هَذَا الْبَلَدِ - تَقْوِيمٍ )", "jawapan_ar": "سِينِينَ: سِينَاءُ وَهِيَ الْبُقْعَةُ الَّتِي فِيهَا الْجَبَلُ. هَذَا الْبَلَدِ: مَكَّةُ الْمُكَرَّمَةُ. تَقْوِيمٍ: تَعْدِيلٍ لِشَكْلِهِ وَصُورَتِهِ وَتَسْوِيَةِ أَعْضَائِهِ.", "jawapan_ms": "سِينِينَ: Bukit Sinai. هَذَا الْبَلَدِ: Kota Makkah. تَقْوِيمٍ: Bentuk kejadian yang sebaik-baiknya dan sempurna anggotanya." },
+          { "soalan_ar": "ب) ١- لِمَاذَا أَقْسَمَ اللهُ بِالتِّينِ وَالزَّيْتُونِ؟ ٢- مَا السِّرُّ الْبَلاَغِيُّ فِي قَوْلِهِ: ﴿أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ﴾؟", "soalan_ms": "b) 1- Mengapakah Allah bersumpah dengan buah tin dan zaitun? 2- Apakah rahsia balaghah pada ayat 8?", "jawapan_ar": "١- لأَنَّهُمَا عَجِيبَانِ مِنْ بَيْنِ الأَشْجَارِ الْمُثْمِرَةِ (أَوْ إِشَارَةً إِلَى مَنْبَتِهِمَا بِبَيْتِ الْمَقْدِسِ مَهْبِطِ الْوَحْيِ). ٢- اِسْتِفْهَامٌ تَقْرِيرِيٌّ.", "jawapan_ms": "1- Kerana kedua-duanya pohon berbuah yang menakjubkan dan merujuk kepada tempat tumbuhnya di Baitul Maqdis. 2- Istifham taqriri." },
+          { "soalan_ar": "ج) فَسِّرْ قَوْلَ اللهِ تَعَالَى: ﴿إِلاَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ﴾.", "soalan_ms": "c) Tafsirkan firman Allah Taala ayat ke-6 Surah al-Tin.", "jawapan_ar": "إِلاَّ الَّذِينَ جَمَعُوا بَيْنَ الإِيمَانِ وَالْعَمَلِ الصَّالِحِ، فَلَهُمْ ثَوَابٌ جَزِيلٌ غَيْرُ مَقْطُوعٍ يَنْجُونَ بِهِ مِنَ النَّارِ.", "jawapan_ms": "Kecuali orang-orang yang menghimpunkan antara iman dan amal soleh, maka bagi mereka pahala yang besar dan tidak putus-putus." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- الْقَسَمُ بِمَوَاضِعَ ثَلاَثَةٍ مُقَدَّسَةٍ هِيَ مَقَامُ الأَنْبِيَاءِ وَمَهْبِطُ الْوَحْيِ. ٢- إِقَامَةُ الدَّلِيلِ عَلَى الْبَعْثِ بَعْدَ الْمَوْتِ.", "jawapan_ms": "1- Sumpah dengan tiga tempat suci tempat turunnya wahyu kepada para nabi. 2- Menegakkan dalil kebangkitan semula selepas mati." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال الخامس", "tajuk_ar": "سورة القارعة (١ - ١١)", "tajuk_ms": "Surah Al-Qari'ah (Ayat 1–11)",
+        "tip": "Susunan jawapan tempat kosong (ج) ialah: الكثرة -> الذلة -> جانب -> النار.",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( رَّاضِيَةٍ - فَأُمُّهُ - حَامِيَةٌ )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( رَّاضِيَةٍ - فَأُمُّهُ - حَامِيَةٌ )", "jawapan_ar": "رَّاضِيَةٍ: مَرْضِيَّةٍ يَرْضَاهَا صَاحِبُهَا. فَأُمُّهُ: فَمَسْكَنُهُ وَمَأْوَاهُ. حَامِيَةٌ: بَلَغَتِ النِّهَايَةَ فِي الْحَرَارَةِ.", "jawapan_ms": "رَّاضِيَةٍ: Kehidupan yang diredai dan menyenangkan. فَأُمُّهُ: Tempat tinggal dan kembalinya. حَامِيَةٌ: Api yang sangat panas membakar." },
+          { "soalan_ar": "ب) ١- لِمَاذَا شَبَّهَ اللهُ الْجِبَالَ بِـ 'الْعِهْنِ الْمَنْفُوشِ'؟ ٢- مَا السِّرُّ الْبَلاَغِيُّ فِي: ﴿فَهُوَ فِي عِيشَةٍ رَّاضِيَةٍ﴾؟", "soalan_ms": "b) 1- Mengapakah gunung diserupakan dengan bulu dibusar? 2- Apakah rahsia balaghah pada 'fi isyatin radiyah'?", "jawapan_ar": "١- لِتَفَرُّقِ أَجْزَائِهَا وَتَطَايُرِهَا وَتَغَيُّرِ أَلْوَانِهَا. ٢- مَجَازٌ مُرْسَلٌ عَلاَقَتُهُ الْمَحَلِّيَّةُ.", "jawapan_ms": "1- Kerana bahagian gunung berpecah-belah, berterbangan, dan berubah keadaannya seperti bulu dicelup warna. 2- Majaz mursal ('alaqah mahalliyyah)." },
+          { "soalan_ar": "ج) اِمْلَأِ الْفَرَاغَاتِ الآتِيَةِ بِالْكَلِمَاتِ الَّتِي بَيْنَ الْقَوْسَيْنِ: ( الكثرة - الذلة - جانب - النار )", "soalan_ms": "c) Isikan tempat kosong perumpamaan manusia seperti kelkatu.", "jawapan_ar": "١- الْكَثْرَةِ  ٢- الذِّلَّةِ  ٣- جَانِبٍ  ٤- النَّارِ", "jawapan_ms": "1- Banyak (الْكَثْرَةِ), 2- Hina/lemah (الذِّلَّةِ), 3- Penjuru/arah (جَانِبٍ), 4- Api (النَّارِ)." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- مَنْ ثَقُلَتْ مَوَازِينُهُ فَازَ وَمَنْ خَفَّتْ مَوَازِينُهُ خَسِرَ. ٢- النَّارُ الَّتِي تَوَعَّدَ اللهُ بِهَا أَشَدُّ حَرَارَةً مِنْ نَارِ الدُّنْيَا.", "jawapan_ms": "1- Sesiapa berat timbangan amalnya akan berjaya dan sesiapa ringan akan rugi. 2- Api neraka jauh lebih panas daripada api dunia." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال السادس", "tajuk_ar": "سورة العصر (١ - ٣)", "tajuk_ms": "Surah Al-Asr (Ayat 1–3)",
+        "tip": "Susunan jawapan tempat kosong (ج) ialah: بالأمر -> إنكاره -> توحيد -> اتباع.",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( الْعَصْرِ - الإِنْسَانَ - بِالْحَقِّ )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( الْعَصْرِ - الإِنْسَانَ - بِالْحَقِّ )", "jawapan_ar": "الْعَصْرِ: صَلاَةِ الْعَصْرِ (أَوِ الدَّهْرِ). الإِنْسَانَ: جِنْسِ الإِنْسَانِ. بِالْحَقِّ: بِالأَمْرِ الثَّابِتِ الَّذِي لاَ يَسُوغُ إِنْكَارُهُ.", "jawapan_ms": "الْعَصْرِ: Solat Asar (atau masa). الإِنْسَانَ: Jenis manusia seluruhnya. بِالْحَقِّ: Kebenaran tetap yang tidak boleh diingkari." },
+          { "soalan_ar": "ب) لِمَاذَا أَقْسَمَ اللهُ تَعَالَى بِـ 'الْعَصْرِ' فِي قَوْلِهِ تَعَالَى: ﴿وَالْعَصْرِ﴾؟", "soalan_ms": "b) Mengapakah Allah Taala bersumpah dengan 'al-Asr'?", "jawapan_ar": "أَقْسَمَ بِصَلاَةِ الْعَصْرِ؛ لِفَضْلِهَا، وَلأَنَّ التَّكْلِيفَ فِي أَدَائِهَا أَشَقُّ؛ لِتَهَافُتِ النَّاسِ فِي أَدَائِهَا.", "jawapan_ms": "Allah bersumpah dengan solat Asar kerana kelebihannya dan kerana kesukaran menunaikannya disebabkan manusia sering lalai pada waktu itu." },
+          { "soalan_ar": "ج) أَكْمِلْ تَفْسِيرَ الآيَةِ: ﴿وَتَوَاصَوْا بِالْحَقِّ﴾ بِالْكَلِمَاتِ الَّتِي بَيْنَ الْقَوْسَيْنِ: ( بالأمر - اتباع - توحيد - إنكاره )", "soalan_ms": "c) Lengkapkan tafsiran ayat 'Wa tawasau bil-haqqi'.", "jawapan_ar": "١- بِالأَمْرِ  ٢- إِنْكَارِهِ  ٣- تَوْحِيدِ  ٤- اتِّبَاعِ", "jawapan_ms": "1- Perkara (بِالأَمْرِ), 2- Mengingkarinya (إِنْكَارِهِ), 3- Mengesakan (تَوْحِيدِ), 4- Mengikuti (اتِّبَاعِ)." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- فَضْلُ صَلاَةِ الْعَصْرِ. ٢- الإِنْسَانُ فِي خُسْرَانٍ إِلاَّ مَنْ آمَنَ وَعَمِلَ صَالِحًا وَتَوَاصَى بِالْحَقِّ وَالصَّبْرِ.", "jawapan_ms": "1- Kelebihan solat Asar. 2- Manusia dalam kerugian kecuali yang beriman, beramal soleh, dan berpesan dengan kebenaran serta kesabaran." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال السابع", "tajuk_ar": "سورة النصر وسورة الإخلاص", "tajuk_ms": "Surah Al-Nasr & Surah Al-Ikhlas",
+        "tip": "Perhatikan jawapan tanda (√) atau (X) pada bahagian (ج): item 1 salah kerana ada tambahan perkataan 'على الطريق' yang tiada dalam takrif asal.",
+        "pecahan": [
+          { "soalan_ar": "أ) هَاتِ مَعَانِيَ الْكَلِمَاتِ الآتِيَةِ: ( رَأَيْتَ - فَسَبِّحْ - تَوَّابًا )", "soalan_ms": "a) Berikan maksud perkataan-perkataan berikut: ( رَأَيْتَ - فَسَبِّحْ - تَوَّابًا )", "jawapan_ar": "رَأَيْتَ: أَبْصَرْتَ أَوْ عَرَفْتَ. فَسَبِّحْ: فَقُلْ سُبْحَانَ اللهِ (نَزِّهِ اللهَ). تَوَّابًا: الْكَثِيرُ الْقَبُولِ لِلتَّوْبَةِ.", "jawapan_ms": "رَأَيْتَ: Kamu melihat atau mengetahui. فَسَبِّحْ: Ucapkanlah Subhanallah (sucikan Allah). تَوَّابًا: Maha Banyak menerima taubat." },
+          { "soalan_ar": "ب) ١- أَهَذِهِ السُّورَةُ مَكِّيَّةٌ أَمْ مَدَنِيَّةٌ؟ ٢- مَا الْفَرْقُ بَيْنَ النَّصْرِ وَالْفَتْحِ؟", "soalan_ms": "b) 1- Adakah Surah al-Nasr Makkiyyah atau Madaniyyah? 2- Apakah perbezaan antara al-Nasr dan al-Fath?", "jawapan_ar": "١- سُورَةٌ مَدَنِيَّةٌ. ٢- النَّصْرُ: نَصْرُ رَسُولِ اللهِ ﷺ عَلَى الْعَرَبِ وَقُرَيْشٍ. الْفَتْحُ: فَتْحُ مَكَّةَ وَالْبِلاَدِ.", "jawapan_ms": "1- Surah Madaniyyah. 2- Al-Nasr ialah pertolongan kemenangan Rasulullah ﷺ ke atas Arab dan Quraisy, manakala al-Fath ialah pembukaan Kota Makkah." },
+          { "soalan_ar": "ج) ضَعْ عَلاَمَةَ (√) أَوْ (X) أَمَامَ الْعِبَارَاتِ الأَرْبَعِ فِي سُورَةِ الإِخْلاَصِ.", "soalan_ms": "c) Letakkan tanda (√) bagi pernyataan betul dan (X) bagi salah dalam Surah al-Ikhlas.", "jawapan_ar": "١- ( X )   ٢- ( √ )   ٣- ( √ )   ٤- ( √ )", "jawapan_ms": "1-(X) Takrif sebenar 'على الدوام' bukan 'على الطريق', 2-(√), 3-(√), 4-(√)." },
+          { "soalan_ar": "د) اُذْكُرْ اثْنَيْنِ فَقَطْ مِمَّا يُسْتَفَادُ مِنَ الآيَاتِ السَّابِقَةِ.", "soalan_ms": "d) Sebutkan dua sahaja pengajaran daripada ayat-ayat di atas.", "jawapan_ar": "١- كُلُّ نِعْمَةٍ مِنَ اللهِ تَسْتَوْجِبُ الشُّكْرَ وَالْحَمْدَ وَالاِسْتِغْفَارَ. ٢- تَوْحِيدُ اللهِ وَتَنْزِيهُهُ عَنِ الشَّبِيهِ وَالْوَلَدِ.", "jawapan_ms": "1- Setiap nikmat Allah wajib disyukuri dengan tasbih dan istighfar. 2- Mengesakan Allah dan mensucikan-Nya daripada persamaan dan anak." }
+        ]
+      }
+    ];
+
+    const tafsirNotes = [
+      { "penggal": "Penggal 1", "bab": "Surah 1–3: Al-Takwir, Al-A'la & Al-Dhuha", "tajuk_ms": "Huru-hara Kiamat, Penyucian Jiwa & Nikmat Ke Atas Nabi ﷺ", "isi_ar": "سُورَةُ التَّكْوِيرِ (مَكِّيَّةٌ ٢٩ آيَةً): تَصْوِيرُ أَهْوَالِ يَوْمِ الْقِيَامَةِ وَصِدْقُ الْقُرْءَانِ. سُورَةُ الأَعْلَى (مَكِّيَّةٌ ١٩ آيَةً): تَنْزِيهُ اللهِ وَتَزْكِيَةُ النَّفْسِ. سُورَةُ الضُّحَى (مَكِّيَّةٌ ١١ آيَةً): تَبْشِيرُ النَّبِيِّ ﷺ وَتَعْدِيدُ نِعَمِ اللهِ عَلَيْهِ.", "isi_ms": "Surah al-Takwir (Makkiyyah, 29 ayat) menerangkan tanda kiamat dan kemuliaan al-Quran. Surah al-A'la (Makkiyyah, 19 ayat) mengajar tasbih dan mengutamakan akhirat. Surah al-Dhuha (Makkiyyah, 11 ayat) menegaskan Allah tidak meninggalkan Nabi ﷺ dan mengajar berbuat baik kepada anak yatim serta peminta." },
+      { "penggal": "Penggal 1", "bab": "Surah 4–6: Al-Tin, Al-Zalzalah & Al-Qari'ah", "tajuk_ms": "Penciptaan Manusia & Timbangan Amal Hari Kiamat", "isi_ar": "سُورَةُ التِّينِ (مَكِّيَّةٌ ٨ آيَاتٍ): خَلْقُ الإِنْسَانِ فِي أَحْسَنِ تَقْوِيمٍ. سُورَةُ الزَّلْزَلَةِ (مَكِّيَّةٌ ٨ آيَاتٍ): شَهَادَةُ الأَرْضِ وَجَزَاءُ مِثْقَالِ الذَّرَّةِ. سُورَةُ الْقَارِعَةِ (مَكِّيَّةٌ ١١ آيَةً): مَوَازِينُ الأَعْمَالِ بَيْنَ الْعِيشَةِ الرَّاضِيَةِ وَالْهَاوِيَةِ.", "isi_ms": "Surah al-Tin (Makkiyyah, 8 ayat) menekankan kemuliaan insan yang beriman dan beramal soleh. Surah al-Zalzalah (8 ayat) menjelaskan balasan setiap amalan walau seberat zarah. Surah al-Qari'ah (11 ayat) membandingkan nasib golongan berat timbangan amal dengan golongan ringan timbangan amal." },
+      { "penggal": "Semester 2", "bab": "Surah 7–10: Al-Takathur, Al-Asr, Al-Fil & Al-Nasr", "tajuk_ms": "Lalai Dunia, Nilai Masa, Tentera Bergajah & Pembukaan Makkah", "isi_ar": "التَّكَاثُرُ (مَكِّيَّةٌ ٨ آيَاتٍ): ذَمُّ التَّبَاهِي بِالأَمْوَالِ. الْعَصْرُ (٣ آيَاتٍ): أَسْبَابُ النَّجَاةِ الأَرْبَعَةُ. الْفِيلُ (مَكِّيَّةٌ ٥ آيَاتٍ): حِفْظُ الْكَعْبَةِ مِنْ جَيْشِ أَبْرَهَةَ. النَّصْرُ (مَدَنِيَّةٌ ٣ آيَاتٍ): فَتْحُ مَكَّةَ وَالإِعْلاَمُ بِقُرْبِ أَجَلِ الرَّسُولِ ﷺ.", "isi_ms": "Surah al-Takathur memberi amaran daripada lalai mengejar harta. Surah al-Asr menggariskan 4 syarat selamat dari kerugian (iman, amal soleh, pesan kebenaran, pesan kesabaran). Surah al-Fil mengisahkan kehancuran tentera bergajah Abrahah. Surah al-Nasr (Madaniyyah, 3 ayat) mengkhabarkan pembukaan Makkah." },
+      { "penggal": "Semester 2", "bab": "Surah 11–13: Al-Ikhlas, Al-Falaq & Al-Nas", "tajuk_ms": "Tauhid Murni & Perlindungan Daripada Kejahatan Makhluk", "isi_ar": "الإِخْلاَصُ (٤ آيَاتٍ): تَوْحِيدُ اللهِ وَتَنْزِيهُهُ (أُسْلُوبُ قَصْرٍ فِي اللهُ الصَّمَدُ). الْفَلَقُ (٥ آيَاتٍ): الاِسْتِعَاذَةُ مِنْ شَرِّ الْغَاسِقِ وَالسِّحْرِ وَالْحَسَدِ. النَّاسُ (٦ آيَاتٍ): الاِسْتِعَاذَةُ بِرَبِّ النَّاسِ مِنْ وَسْوَاسِ الشَّيْطَانِ مِنَ الْجِنَّةِ وَالنَّاسِ.", "isi_ms": "Surah al-Ikhlas (4 ayat) memurnikan akidah keesaan Allah. Surah al-Falaq (5 ayat) mengajar memohon perlindungan daripada kejahatan malam gelap, sihir, dan dengki. Surah al-Nas (6 ayat) mengajar berlindung kepada Allah daripada bisikan syaitan jin dan manusia." }
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const byId = id => document.getElementById(id);
+      const questionList = byId('tafsir-questions');
+      const noteList = byId('tafsir-notes');
+      const filterYear = byId('tafsir-filter-year');
+      const filterSection = byId('tafsir-filter-section');
+      const filterTerm = byId('tafsir-filter-term');
+      const search = byId('tafsir-search');
+      const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[char]);
+      let showTranslations = true;
+      let showAnswers = false;
+      let showTips = false;
+
+      function renderQuestions() {
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = tafsirQuestions.filter(question => {
+          const matchesYear = filterYear.value === 'semua' || String(question.tahun) === filterYear.value;
+          const matchesSection = filterSection.value === 'semua' || question.bahagian === filterSection.value;
+          const searchable = [
+            question.tajuk_ms, question.tajuk_ar, question.tip,
+            ...(question.pecahan || []).flatMap(part => [part.soalan_ar, part.soalan_ms, part.jawapan_ar, part.jawapan_ms])
+          ].join(' ').toLocaleLowerCase();
+          return matchesYear && matchesSection && (!query || searchable.includes(query));
+        });
+
+        byId('tafsir-stat-questions').textContent = String(tafsirQuestions.length);
+        if (!filtered.length) {
+          questionList.innerHTML = `<div class="tauhid-empty"><span class="tauhid-empty-star" aria-hidden="true">۞</span><p>Tiada soalan yang sepadan dengan carian atau tapisan ini.</p></div>`;
+          return;
+        }
+
+        questionList.innerHTML = filtered.map(question => `
+          <article class="tauhid-question-card">
+            <header class="tauhid-card-heading">
+              <div>
+                <span class="tauhid-question-meta">SMU ${escapeHtml(question.tahun)} <i aria-hidden="true">·</i> ${escapeHtml(question.bahagian || '')}</span>
+                <h3>${escapeHtml(question.tajuk_ms || question.nombor_ar || 'Soalan')}</h3>
+              </div>
+              ${question.nombor_ar ? `<span class="tauhid-question-number" lang="ar" dir="rtl">${escapeHtml(question.nombor_ar)}</span>` : ''}
+            </header>
+            ${(question.pecahan || []).map(part => `
+              <div class="tauhid-subquestion">
+                <p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.soalan_ar || '')}</p>
+                <p class="tauhid-translation ${showTranslations ? '' : 'is-hidden'}">${escapeHtml(part.soalan_ms || '')}</p>
+                <div class="tauhid-answer ${showAnswers ? '' : 'is-hidden'}">
+                  ${part.jawapan_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.jawapan_ar)}</p>` : ''}
+                  <p>${escapeHtml(part.jawapan_ms || '')}</p>
+                </div>
+              </div>
+            `).join('')}
+            ${question.tip ? `<p class="tauhid-tip ${showTips ? '' : 'is-hidden'}"><strong>Tip peperiksaan:</strong> ${escapeHtml(question.tip)}</p>` : ''}
+          </article>
+        `).join('');
+      }
+
+      function renderNotes() {
+        const selectedTerm = filterTerm.value;
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = tafsirNotes.filter(note => {
+          const matchesTerm = selectedTerm === 'semua' || note.penggal === selectedTerm;
+          const searchable = [note.penggal, note.bab, note.tajuk_ms, note.isi_ar, note.isi_ms].join(' ').toLocaleLowerCase();
+          return matchesTerm && (!query || searchable.includes(query));
+        });
+        if (!filtered.length) {
+          noteList.innerHTML = `<div class="tauhid-empty"><span class="tauhid-empty-star" aria-hidden="true">۞</span><p>Tiada nota yang sepadan dengan carian atau saringan ini.</p></div>`;
+          return;
+        }
+        noteList.innerHTML = filtered.map(note => `
+          <article class="tauhid-note-card">
+            <span class="tauhid-note-meta">${escapeHtml(note.penggal || '')} · ${escapeHtml(note.bab || '')}</span>
+            <h3>${escapeHtml(note.tajuk_ms || '')}</h3>
+            ${note.isi_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(note.isi_ar)}</p>` : ''}
+            <p>${escapeHtml(note.isi_ms || '')}</p>
+          </article>
+        `).join('');
+      }
+
+      document.querySelectorAll('.tafsir-nav [data-panel]').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          const target = link.dataset.panel;
+          document.querySelectorAll('.tafsir-nav [data-panel]').forEach(item => item.classList.toggle('active', item === link));
+          byId('tafsir-bank').hidden = target !== 'bank';
+          byId('tafsir-notes-panel').hidden = target !== 'notes';
+        });
+      });
+
+      filterYear.addEventListener('change', renderQuestions);
+      filterSection.addEventListener('change', renderQuestions);
+      filterTerm.addEventListener('change', renderNotes);
+      search.addEventListener('input', () => {
+        renderQuestions();
+        renderNotes();
+      });
+
+      function wireToggle(id, label, getState, setState, visibleText, hiddenText) {
+        const button = byId(id);
+        button.addEventListener('click', () => {
+          setState(!getState());
+          button.setAttribute('aria-pressed', String(getState()));
+          button.textContent = getState() ? hiddenText : visibleText;
+          renderQuestions();
+        });
+        button.textContent = getState() ? hiddenText : visibleText;
+        button.setAttribute('aria-label', label);
+      }
+
+      wireToggle('tafsir-toggle-trans', 'Togol terjemahan Melayu', () => showTranslations, value => { showTranslations = value; }, 'Papar terjemahan', 'Sembunyi terjemahan');
+      wireToggle('tafsir-toggle-answers', 'Togol jawapan', () => showAnswers, value => { showAnswers = value; }, 'Papar jawapan', 'Sembunyi jawapan');
+      wireToggle('tafsir-toggle-tips', 'Togol tip peperiksaan', () => showTips, value => { showTips = value; }, 'Papar tip peperiksaan', 'Sembunyi tip peperiksaan');
+
+      renderQuestions();
+      renderNotes();
+    });
+  </script>
+</body>
+</html>

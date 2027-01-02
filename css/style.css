@@ -1201,3 +1201,320 @@ body {
     width: 100%;
   }
 }
+
+/* Al-Tafsir royal plum and soft lavender-ivory theme */
+.tafsir-page {
+  --tauhid-ink: #2e2439;
+  --tauhid-muted: #71647f;
+  --tauhid-amber: #8052a5;
+  --tauhid-amber-dark: #4a2d68;
+  --tauhid-gold: #bca3d5;
+  --tauhid-gold-light: #eadcf7;
+  --tauhid-ivory: #fdfaff;
+  --tauhid-paper: #f2ebf8;
+  --tauhid-line: #e4d9ed;
+  background: linear-gradient(180deg, #f3edf8 0%, #fcf9ff 420px);
+  color: var(--tauhid-ink);
+}
+
+.tafsir-page .site-header {
+  background: rgba(253, 250, 255, 0.94);
+  border-color: var(--tauhid-line);
+}
+
+.tafsir-page .brand {
+  text-decoration: none;
+}
+
+.tafsir-page .brand-badge {
+  background: linear-gradient(135deg, #38204f, #714b8c);
+}
+
+.tafsir-page .brand-title {
+  color: #4a2d68;
+}
+
+.tafsir-page .brand-sub {
+  color: #71647f;
+}
+
+.tafsir-page .subject-switcher {
+  border-color: #dfd1e9;
+  background: rgba(86, 54, 113, 0.06);
+}
+
+.tafsir-page .subject-link:hover,
+.tafsir-page .subject-link:focus-visible {
+  background: #eee5f5;
+  color: #4a2d68;
+}
+
+.tafsir-page .subject-link.active,
+.tafsir-page .subject-link[aria-current="page"] {
+  background: linear-gradient(135deg, #38204f, #694587);
+  color: #fffaff;
+}
+
+.tafsir-page .subject-link:focus-visible,
+.tafsir-page .subject-switcher:focus-within {
+  outline-color: rgba(128, 82, 165, 0.42);
+}
+
+.tafsir-page .tafsir-nav .nav-link {
+  color: #71647f;
+}
+
+.tafsir-page .tafsir-nav .nav-link:hover {
+  background: #eee5f5;
+  color: #4a2d68;
+}
+
+.tafsir-page .tafsir-nav .nav-link.active {
+  background: #4a2d68;
+  color: #fdfaff;
+}
+
+.tafsir-hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(196, 159, 226, 0.25), transparent 35%),
+    linear-gradient(118deg, #271637 0%, #3b2055 50%, #593579 100%);
+}
+
+.tafsir-hero::after {
+  z-index: 0;
+  background:
+    linear-gradient(90deg, rgba(33, 18, 48, 0.14), rgba(44, 25, 63, 0.08) 55%, rgba(37, 20, 54, 0.2)),
+    radial-gradient(ellipse at 76% 74%, rgba(185, 143, 222, 0.12), transparent 46%);
+}
+
+.tafsir-geometry {
+  z-index: 1;
+  color: rgba(231, 211, 248, 0.16);
+}
+
+.tafsir-quran-art {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: max(2%, calc((100vw - 1200px) / 2));
+  width: min(49vw, 600px);
+  height: auto;
+  overflow: visible;
+  opacity: 0.94;
+  transform: translateY(-44%);
+  filter: drop-shadow(0 16px 30px rgba(13, 6, 23, 0.26));
+  pointer-events: none;
+}
+
+.tafsir-hero-content {
+  z-index: 2;
+  max-width: 1180px;
+}
+
+.tafsir-badge {
+  color: #f4e8ff;
+  border-color: rgba(222, 190, 246, 0.5);
+  background: rgba(227, 201, 248, 0.12);
+}
+
+.tafsir-badge-soft {
+  color: #e9d8f8;
+  border-color: rgba(221, 193, 244, 0.3);
+  background: rgba(24, 13, 36, 0.25);
+}
+
+.tafsir-eyebrow {
+  color: #d7b6f0;
+}
+
+.tafsir-hero h1 span {
+  color: #e7cdf8;
+}
+
+.tafsir-lead {
+  max-width: 620px;
+  color: rgba(253, 248, 255, 0.91);
+}
+
+.tafsir-stats > div {
+  border-color: rgba(223, 198, 244, 0.36);
+  background: rgba(31, 17, 45, 0.45);
+}
+
+.tafsir-stats span {
+  color: rgba(242, 229, 252, 0.82);
+}
+
+.tafsir-page .tauhid-overline {
+  color: #8052a5;
+}
+
+.tafsir-page .tauhid-section-heading h2 {
+  color: #4a2d68;
+}
+
+.tafsir-page .tauhid-section-heading p:not(.tauhid-overline) {
+  color: #71647f;
+}
+
+.tafsir-page .tauhid-controls {
+  border-color: #e4d9ed;
+  background: rgba(253, 250, 255, 0.9);
+  box-shadow: 0 8px 24px rgba(61, 39, 78, 0.06);
+}
+
+.tafsir-page .tauhid-field {
+  color: #39284c;
+}
+
+.tafsir-page .tauhid-field select,
+.tafsir-page .tauhid-field input {
+  border-color: #d7c8e3;
+  background: #fff;
+  color: #2e2439;
+}
+
+.tafsir-page .tauhid-field select:focus-visible,
+.tafsir-page .tauhid-field input:focus-visible,
+.tafsir-page .tauhid-toggle:focus-visible {
+  outline-color: rgba(128, 82, 165, 0.36);
+}
+
+.tafsir-page .tauhid-toggle {
+  border-color: #d4c2e2;
+  background: #fbf7ff;
+  color: #4a2d68;
+}
+
+.tafsir-page .tauhid-toggle:hover {
+  border-color: #8052a5;
+  background: #f1e9f8;
+}
+
+.tafsir-page .tauhid-toggle[aria-pressed="true"] {
+  border-color: #4a2d68;
+  background: #4a2d68;
+  color: #fffaff;
+}
+
+.tafsir-page .tauhid-question-card,
+.tafsir-page .tauhid-note-card,
+.tafsir-page .tauhid-empty {
+  border-color: #e4d9ed;
+  background: #fdfaff;
+  box-shadow: 0 8px 24px rgba(61, 39, 78, 0.055);
+}
+
+.tafsir-page .tauhid-card-heading {
+  border-color: #eee6f4;
+}
+
+.tafsir-page .tauhid-question-meta,
+.tafsir-page .tauhid-note-meta {
+  color: #8052a5;
+}
+
+.tafsir-page .tauhid-question-meta i {
+  color: #aa8bc3;
+}
+
+.tafsir-page .tauhid-card-heading h3,
+.tafsir-page .tauhid-note-card h3 {
+  color: #4a2d68;
+}
+
+.tafsir-page .tauhid-question-number {
+  border-color: #ded0e9;
+  background: #f2ebf8;
+  color: #4a2d68;
+}
+
+.tafsir-page .tauhid-subquestion {
+  border-color: #f0eaf5;
+}
+
+.tafsir-page .tauhid-arabic {
+  color: #3b2b4d;
+}
+
+.tafsir-page .tauhid-translation,
+.tafsir-page .tauhid-answer,
+.tafsir-page .tauhid-note-card > p:not(.tauhid-arabic) {
+  color: #71647f;
+}
+
+.tafsir-page .tauhid-answer {
+  border-inline-start-color: #a98ac4;
+  background: #f4eef9;
+  color: #39284c;
+}
+
+.tafsir-page .tauhid-tip {
+  border-color: #dfcbed;
+  background: #f7f0fc;
+  color: #4b3260;
+}
+
+.tafsir-page .tauhid-empty {
+  background: rgba(253, 250, 255, 0.78);
+  color: #71647f;
+}
+
+.tafsir-page .tauhid-empty-star {
+  color: #9c79b9;
+}
+
+.tafsir-page .tauhid-note-meta {
+  background: #f0e8f6;
+}
+
+.tafsir-page .tauhid-note-card .tauhid-arabic {
+  border-color: #eee6f4;
+}
+
+.tafsir-footer {
+  background: #2e1b40;
+  color: #f7efff;
+}
+
+.tafsir-footer p + p {
+  color: rgba(247, 239, 255, 0.76);
+}
+
+@media (max-width: 900px) {
+  .tafsir-page .header-inner {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .tafsir-hero {
+    padding: 44px 0 36px;
+  }
+
+  .tafsir-quran-art {
+    top: auto;
+    right: -14%;
+    bottom: -6%;
+    width: 108%;
+    opacity: 0.25;
+    transform: none;
+  }
+
+  .tafsir-geometry {
+    width: 100%;
+    opacity: 0.68;
+  }
+
+  .tafsir-lead {
+    max-width: 100%;
+  }
+
+  .tafsir-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tafsir-stats > div:last-child {
+    grid-column: 1 / -1;
+  }
+}
