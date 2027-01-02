@@ -1276,71 +1276,24 @@ body {
 
 .tafsir-hero {
   background:
-    radial-gradient(ellipse at 82% 18%, rgba(196, 159, 226, 0.25), transparent 35%),
-    linear-gradient(118deg, #271637 0%, #3b2055 52%, #593579 100%);
+    linear-gradient(120deg, rgba(173, 132, 49, 0.18), transparent 48%),
+    linear-gradient(120deg, #271637 0%, #3b2055 72%, #40295c 100%);
+}
+
+.tafsir-page .hero-backdrop {
+  background-image: url("../quran-banner.jpg");
+  background-position: center 38%;
+  filter: brightness(0.76) contrast(1.08) saturate(0.9);
 }
 
 .tafsir-hero::after {
-  z-index: 1;
   background:
-    linear-gradient(90deg, #271637 0%, #332047 34%, rgba(51, 32, 71, 0.96) 48%, rgba(51, 32, 71, 0.74) 64%, rgba(51, 32, 71, 0.24) 100%),
-    linear-gradient(115deg, rgba(173, 132, 49, 0.23), rgba(173, 132, 49, 0.06) 45%, transparent 76%);
+    linear-gradient(90deg, #271637 0%, #332047 34%, rgba(51, 32, 71, 0.96) 48%, rgba(51, 32, 71, 0.72) 70%, rgba(51, 32, 71, 0.34) 100%),
+    linear-gradient(115deg, rgba(173, 132, 49, 0.22), transparent 48%);
 }
 
-.tafsir-geometry {
-  z-index: 2;
-  color: rgba(231, 211, 248, 0.16);
-}
-
-.tafsir-quran-art {
-  position: absolute;
-  z-index: 0;
-  inset: 0 0 0 auto;
-  width: min(66%, 1050px);
-  height: 100%;
-  object-fit: cover;
-  object-position: center 54%;
-  filter: brightness(0.9) contrast(1.08) saturate(0.96);
-  pointer-events: none;
-}
-
-.tafsir-hero-content {
-  z-index: 3;
-  max-width: 1180px;
-}
-
-.tafsir-badge {
-  color: #f4e8ff;
-  border-color: rgba(222, 190, 246, 0.5);
-  background: rgba(227, 201, 248, 0.12);
-}
-
-.tafsir-badge-soft {
-  color: #e9d8f8;
-  border-color: rgba(221, 193, 244, 0.3);
-  background: rgba(24, 13, 36, 0.25);
-}
-
-.tafsir-eyebrow {
-  color: #d7b6f0;
-}
-
-.tafsir-hero h1 span {
-  color: #e7cdf8;
-}
-
-.tafsir-lead {
-  max-width: 620px;
-  color: rgba(253, 248, 255, 0.91);
-}
-
-.tafsir-stats > div {
-  border-color: rgba(223, 198, 244, 0.36);
-  background: rgba(31, 17, 45, 0.45);
-}
-
-.tafsir-stats span {
-  color: rgba(242, 229, 252, 0.82);
+.tafsir-page .hero-stats .stat-card {
+  background: rgba(31, 17, 45, 0.68);
 }
 
 .tafsir-page .tauhid-overline {
@@ -1490,33 +1443,14 @@ body {
     padding: 44px 0 36px;
   }
 
-  .tafsir-quran-art {
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-position: center 58%;
-  }
-
   .tafsir-hero::after {
     background:
-      linear-gradient(180deg, rgba(39, 22, 55, 0.76) 0%, rgba(39, 22, 55, 0.84) 48%, rgba(39, 22, 55, 0.96) 100%),
-      linear-gradient(90deg, rgba(39, 22, 55, 0.62), rgba(39, 22, 55, 0.14));
+      linear-gradient(90deg, #271637 0%, rgba(39, 22, 55, 0.97) 34%, rgba(39, 22, 55, 0.86) 66%, rgba(39, 22, 55, 0.66) 100%),
+      linear-gradient(115deg, rgba(173, 132, 49, 0.2), transparent 52%);
   }
 
-  .tafsir-geometry {
-    width: 100%;
-    opacity: 0.55;
-  }
-
-  .tafsir-lead {
-    max-width: 100%;
-  }
-
-  .tafsir-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .tafsir-stats > div:last-child {
-    grid-column: 1 / -1;
+  .tafsir-page .hero-backdrop {
+    inset-inline-start: 22%;
+    background-position: center 42%;
   }
 }
