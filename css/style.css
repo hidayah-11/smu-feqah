@@ -1731,6 +1731,15 @@ body {
   --tarikh-ivory: #fff9f0;
   --tarikh-paper: #f7efe5;
   --tarikh-line: #e7d8ca;
+  --tauhid-ink: var(--tarikh-ink);
+  --tauhid-muted: var(--tarikh-muted);
+  --tauhid-amber: var(--tarikh-crimson);
+  --tauhid-amber-dark: var(--tarikh-burgundy);
+  --tauhid-gold: #c99e63;
+  --tauhid-gold-light: #f0dfc0;
+  --tauhid-ivory: var(--tarikh-ivory);
+  --tauhid-paper: var(--tarikh-paper);
+  --tauhid-line: var(--tarikh-line);
   background: linear-gradient(180deg, #f5ece3 0%, #fffaf3 420px);
   color: var(--tarikh-ink);
 }
@@ -1815,52 +1824,36 @@ body {
   background: rgba(50, 13, 22, 0.68);
 }
 
-.tarikh-main {
-  padding-top: 42px;
-  padding-bottom: 76px;
-}
-
-.tarikh-content {
-  margin-bottom: 24px;
-  padding: 26px;
-  border: 1px solid var(--tarikh-line);
-  border-radius: 18px;
-  background: rgba(255, 249, 240, 0.92);
+.tarikh-page .tauhid-controls {
+  border-color: var(--tarikh-line);
   box-shadow: 0 8px 24px rgba(76, 25, 33, 0.06);
 }
 
-.tarikh-section-heading h2 {
-  margin: 0;
-  color: var(--tarikh-burgundy);
-  font-size: clamp(1.55rem, 3vw, 2.1rem);
-  line-height: 1.25;
+.tarikh-page .tauhid-toggle:focus-visible {
+  outline-color: rgba(134, 43, 56, 0.35);
 }
 
-.tarikh-section-heading p {
-  margin: 8px 0 0;
-  color: var(--tarikh-muted);
+.tarikh-page .tauhid-card-heading {
+  border-color: var(--tarikh-line);
 }
 
-.tarikh-section-heading .tarikh-overline {
-  margin: 0 0 8px;
-  color: var(--tarikh-crimson);
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+.tarikh-page .tauhid-question-number {
+  border-color: #e0cba9;
+  background: #f6ecdd;
 }
 
-.tarikh-empty {
-  margin-top: 20px;
-  padding: 20px;
-  border: 1px dashed #d9c4b8;
-  border-radius: 14px;
-  background: #fffdf9;
-  color: var(--tarikh-muted);
+.tarikh-page .tauhid-tip {
+  border-color: #e6d2ae;
+  background: #fbf5e9;
+  color: #59402e;
 }
 
-.tarikh-empty p {
-  margin: 0;
+.tarikh-page .tauhid-note-meta {
+  background: #f3e7d9;
+}
+
+.tarikh-page .tauhid-note-card .tauhid-arabic {
+  border-color: var(--tarikh-line);
 }
 
 .tarikh-footer {
@@ -1908,7 +1901,4 @@ body {
     background-position: center 42%;
   }
 
-  .tarikh-content {
-    padding: 20px;
-  }
 }

@@ -30,8 +30,8 @@
         <a class="subject-link active" href="tarikh.html" aria-current="page">Al-Tarikh <span>08/2</span></a>
       </nav>
       <nav class="main-nav tarikh-nav" aria-label="Navigasi Al-Tarikh">
-        <a href="#tarikh-bank" class="nav-link active">Bank Soalan</a>
-        <a href="#tarikh-notes" class="nav-link">Nota Ringkas</a>
+        <a href="#tarikh-bank" class="nav-link active" data-panel="bank">Bank Soalan</a>
+        <a href="#tarikh-notes-panel" class="nav-link" data-panel="notes">Nota Ringkas</a>
       </nav>
     </div>
   </header>
@@ -46,42 +46,282 @@
       <h1 id="tarikh-title">Al-Tarikh Al-Islami <span class="arabic-heading" lang="ar" dir="rtl">(التاريخ الإسلامي)</span></h1>
       <p class="hero-desc">Himpunan bank soalan dan nota ringkas sejarah Islam untuk persediaan peperiksaan Syahadah Al-Rabi'ah Al-Thanawiyah.</p>
       <div class="hero-stats" aria-label="Ringkasan kandungan">
-        <div class="stat-card"><strong>Bank Soalan</strong><span>Latihan peperiksaan</span></div>
-        <div class="stat-card"><strong>Nota Ringkas</strong><span>Ulang kaji topik</span></div>
-        <div class="stat-card"><strong>Arab & Melayu</strong><span>Dwibahasa</span></div>
+        <div class="stat-card"><strong id="tarikh-stat-questions">7</strong><span>Set soalan 2026</span></div>
+        <div class="stat-card"><strong id="tarikh-stat-notes">5</strong><span>Nota ringkas</span></div>
+        <div class="stat-card"><strong>2024–2026</strong><span>Tahun penapisan</span></div>
       </div>
     </div>
   </section>
 
-  <main id="main-content" class="container tarikh-main">
-    <section id="tarikh-bank" class="tarikh-content" aria-labelledby="tarikh-bank-heading">
-      <div class="tarikh-section-heading">
-        <p class="tarikh-overline">Latihan peperiksaan</p>
-        <h2 id="tarikh-bank-heading">Bank Soalan Al-Tarikh (08/2)</h2>
-        <p>Soalan peperiksaan, terjemahan dan panduan jawapan akan disusun di sini.</p>
+  <main id="main-content" class="container tauhid-main">
+    <section id="tarikh-bank" class="tauhid-panel" aria-labelledby="tarikh-questions-heading">
+      <div class="tauhid-section-heading">
+        <div>
+          <p class="tauhid-overline">Latihan peperiksaan</p>
+          <h2 id="tarikh-questions-heading">Bank Soalan Al-Tarikh Al-Islami (08/2)</h2>
+          <p>Tapis mengikut tahun dan bahagian, atau cari topik dan kata kunci.</p>
+        </div>
       </div>
-      <div class="tarikh-empty" role="status">
-        <p>Bank soalan Al-Tarikh sedang disediakan. Kandungan yang disahkan akan dipaparkan di sini.</p>
+      <div class="tauhid-controls" role="region" aria-label="Penapis dan kawalan paparan soalan">
+        <label class="tauhid-field">
+          <span>Tahun peperiksaan</span>
+          <select id="tarikh-filter-year">
+            <option value="semua">Semua tahun</option>
+            <option value="2024">SMU 2024</option>
+            <option value="2025">SMU 2025</option>
+            <option value="2026">SMU 2026</option>
+          </select>
+        </label>
+        <label class="tauhid-field">
+          <span>Bahagian kertas</span>
+          <select id="tarikh-filter-section">
+            <option value="semua">Semua bahagian</option>
+            <option value="القسم الأول">القسم الأول · Bahagian 1</option>
+            <option value="القسم الثاني">القسم الثاني · Bahagian 2</option>
+          </select>
+        </label>
+        <label class="tauhid-field tauhid-search">
+          <span>Cari soalan atau topik</span>
+          <input id="tarikh-search" type="search" placeholder="Cari kata kunci..." autocomplete="off" />
+        </label>
+        <div class="tauhid-toggle-row" aria-label="Kawalan paparan">
+          <button type="button" class="tauhid-toggle" id="tarikh-toggle-trans" aria-pressed="true">Sembunyi terjemahan</button>
+          <button type="button" class="tauhid-toggle" id="tarikh-toggle-answers" aria-pressed="false">Papar jawapan</button>
+          <button type="button" class="tauhid-toggle" id="tarikh-toggle-tips" aria-pressed="false">Papar tip peperiksaan</button>
+        </div>
       </div>
+      <div id="tarikh-questions" class="tauhid-question-list" aria-live="polite"></div>
     </section>
 
-    <section id="tarikh-notes" class="tarikh-content" aria-labelledby="tarikh-notes-heading">
-      <div class="tarikh-section-heading">
-        <p class="tarikh-overline">Ulang kaji pantas</p>
-        <h2 id="tarikh-notes-heading">Nota Ringkas Al-Tarikh</h2>
-        <p>Nota teras sejarah Islam akan disusun mengikut topik untuk rujukan ulang kaji.</p>
+    <section id="tarikh-notes-panel" class="tauhid-panel" aria-labelledby="tarikh-notes-heading" hidden>
+      <div class="tauhid-section-heading tauhid-notes-heading">
+        <div>
+          <p class="tauhid-overline">Ulang kaji pantas</p>
+          <h2 id="tarikh-notes-heading">Nota Ringkas Al-Tarikh</h2>
+          <p>Nota teras disusun mengikut penggal untuk rujukan ulang kaji.</p>
+        </div>
+        <label class="tauhid-field tauhid-term-filter">
+          <span>Saringan penggal</span>
+          <select id="tarikh-filter-term">
+            <option value="semua">Semua penggal</option>
+            <option value="Penggal 1">Penggal 1</option>
+            <option value="Semester 2">Semester 2</option>
+          </select>
+        </label>
       </div>
-      <div class="tarikh-empty" role="status">
-        <p>Nota Al-Tarikh yang disahkan akan dipaparkan di sini.</p>
-      </div>
+      <div id="tarikh-notes" class="tauhid-notes-grid" aria-live="polite"></div>
     </section>
   </main>
 
-  <footer class="tarikh-footer">
+  <footer class="tauhid-footer tarikh-footer">
     <div class="container">
       <p><strong>Portal Pembelajaran SMU Tingkatan 4</strong> · Al-Tarikh Al-Islami (08/2)</p>
       <p>Yayasan Islam Kelantan (YIK)</p>
     </div>
   </footer>
+
+  <script>
+    const tarikhQuestions = [
+      {
+        "tahun": 2026, "bahagian": "القسم الأول", "nombor_ar": "السؤال الأول", "tajuk_ar": "أسئلة موضوعية شاملة (٢٠ فقرة)", "tajuk_ms": "Soalan Objektif Aneka Pilihan (20 Item Lengkap)",
+        "tip": "القسم الأول mengandungi 20 soalan objektif wajib dijawab semua (1 markah setiap satu). Hafal tarikh hijrah, gelaran khalifah, dan nama panglima dengan tepat.",
+        "pecahan": [
+          { "soalan_ar": "١- مَنِ الْمَقْصُودُ بِالأَنْصَارِ؟  ٢- مَنِ الْخَلِيفَةُ الرَّابِعُ؟  ٣- خُطْبَةُ أَبِي بَكْرٍ: 'فَإِنْ أَحْسَنْتُ _____ وَإِنْ أَسَأْتُ فَقَوِّمُونِي'  ٤- لِمَاذَا أَشَارَ عُمَرُ بِجَمْعِ الْقُرْءَانِ؟", "soalan_ms": "1- Maksud Ansar? 2- Khalifah ke-4? 3- Sambungan khutbah Abu Bakar? 4- Sebab Umar mencadangkan pengumpulan al-Quran?", "jawapan_ar": "١- (ب) الْمُسْلِمُونَ مِنْ أَهْلِ الْمَدِينَةِ.  ٢- (أ) عَلِيُّ بْنُ أَبِي طَالِبٍ.  ٣- (د) فَأَعِينُونِي.  ٤- (ج) نَظَرًا لِكَثْرَةِ مَنْ قُتِلَ مِنَ الْحُفَّاظِ.", "jawapan_ms": "1-(ب) Penduduk Madinah, 2-(أ) Ali bin Abi Talib, 3-(د) Maka bantulah aku, 4-(ج) Kerana ramai penghafal al-Quran syahid." },
+          { "soalan_ar": "٥- عَيِّنْ وَاحِدًا مِنَ الدَّوَاوِينِ الَّتِي أَنْشَأَهَا عُمَرُ.  ٦- لِمَاذَا يُلَقَّبُ عُثْمَانُ بِصَاحِبِ الْهِجْرَتَيْنِ؟  ٧- أَيْنَ وُلِدَ عَلِيٌّ؟  ٨- مَا الْغَزْوَةُ الَّتِي لَمْ يَحْضُرْ فِيهَا عَلِيٌّ؟", "soalan_ms": "5- Salah satu diwan Umar? 6- Sebab Uthman digelar Sahib al-Hijratayn? 7- Tempat lahir Ali? 8- Perang tidak disertai Ali?", "jawapan_ar": "٥- (د) دِيوَانُ الْعَطَاءِ.  ٦- (أ) لأَنَّهُ هَاجَرَ إِلَى الْحَبَشَةِ وَالْمَدِينَةِ.  ٧- (ب) فِي مَكَّةَ الْمُكَرَّمَةِ.  ٨- (أ) غَزْوَةُ تَبُوكَ.", "jawapan_ms": "5-(د) Diwan al-'Ata', 6-(أ) Berhijrah ke Habsyah & Madinah, 7-(ب) Makkah, 8-(أ) Perang Tabuk (ditugaskan menjaga Madinah)." },
+          { "soalan_ar": "٩- إِلَى أَيْنَ نَقَلَ عَلِيٌّ مَرْكَزَ الْخِلاَفَةِ؟  ١٠- مَنِ الَّذِي قَتَلَ عَلِيًّا؟  ١١- إِلَى مَنْ تُنْسَبُ الدَّوْلَةُ الأُمَوِيَّةُ؟  ١٢- مَتَى انْتَقَلَتِ الْخِلاَفَةُ إِلَى بَنِي أُمَيَّةَ؟", "soalan_ms": "9- Pusat khilafah Ali dipindahkan ke mana? 10- Pembunuh Ali? 11- Dinasti Umawiyah dinisbahkan kepada siapa? 12- Tahun peralihan kuasa kepada Bani Umayyah?", "jawapan_ar": "٩- (ج) إِلَى الْكُوفَةِ.  ١٠- (ب) عَبْدُ الرَّحْمَنِ بْنُ مُلْجَمٍ.  ١١- (د) إِلَى أُمَيَّةَ بْنِ عَبْدِ شَمْسٍ.  ١٢- (ج) فِي سَنَةِ ٤١هـ.", "jawapan_ms": "9-(ج) Kufah, 10-(ب) Abdul Rahman bin Muljam, 11-(د) Umayyah bin Abd Syams, 12-(ج) Tahun 41H." },
+          { "soalan_ar": "١٣- كَمْ عُمْرُ مُعَاوِيَةَ عِنْدَمَا أَسْلَمَ؟  ١٤- لِمَاذَا اتَّخَذَ مُعَاوِيَةُ دِمَشْقَ عَاصِمَةً؟  ١٥- مَتَى تَمَّ بِنَاءُ مَدِينَةِ الْقَيْرَوَانِ؟  ١٦- مَنْ مَيْسُونُ الْكَلْبِيَّةُ؟", "soalan_ms": "13- Umur Muawiyah ketika masuk Islam? 14- Sebab Damsyik dipilih jadi ibu kota? 15- Tahun kota Qairawan siap dibina? 16- Siapakah Maysun al-Kalbiyyah?", "jawapan_ar": "١٣- (د) ٢٣ سَنَةً.  ١٤- (أ) لِتَوَسُّطِهَا بَيْنَ الْبِلاَدِ الإِسْلاَمِيَّةِ.  ١٥- (ج) سَنَةَ ٥٥هـ.  ١٦- (ب) امْرَأَةٌ بَدَوِيَّةٌ.", "jawapan_ms": "13-(د) 23 tahun, 14-(أ) Kedudukannya di tengah-tengah wilayah Islam, 15-(ج) Tahun 55H, 16-(ب) Wanita perkampungan badwi (ibu Yazid)." },
+          { "soalan_ar": "١٧- كَيْفَ نَشَأَ يَزِيدُ؟  ١٨- كَيْفَ كَانَتْ ثَقَافَةُ الْوَلِيدِ فِي اللُّغَةِ الْعَرَبِيَّةِ؟  ١٩- بِمَاذَا لُقِّبَ قُتَيْبَةُ بْنُ مُسْلِمٍ؟  ٢٠- مَتَى بُويِعَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ بِالْخِلاَفَةِ؟", "soalan_ms": "17- Bagaimana pembesaran Yazid? 18- Penguasaan Bahasa Arab al-Walid? 19- Gelaran Qutaibah bin Muslim? 20- Bila Umar bin Abdul Aziz dibai'ah?", "jawapan_ar": "١٧- (د) فَصِيحًا كَرِيمًا وَشَاعِرًا.  ١٨- (أ) ضَعِيفَةً.  ١٩- (ب) كَبِيرَ الْمُجَاهِدِينَ.  ٢٠- (ج) بَعْدَ وَفَاةِ سُلَيْمَانَ.", "jawapan_ms": "17-(د) Fasih, pemurah dan penyair, 18-(أ) Lemah, 19-(ب) Kabir al-Mujahidin, 20-(ج) Selepas kewafatan Sulaiman bin Abdul Malik." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال الثاني", "tajuk_ar": "الخلفاء الراشدون وأبو بكر الصديق", "tajuk_ms": "Khulafa' Rasyidin & Khalifah Abu Bakar al-Siddiq",
+        "tip": "Zaid bin Thabit r.a. ialah sahabat yang ditugaskan oleh Abu Bakar r.a. untuk mengumpul al-Quran, dan Abu Bakar wafat pada tahun 13H di Madinah.",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- مَا الْمَقْصُودُ بِـ 'الرَّاشِدِينَ'؟ وَكَمْ مُدَّةُ حُكْمِهِمْ؟  ٢- اُذْكُرْ ثَلاَثَةً فَقَطْ مِنْ أَسْمَاءِ الْخُلَفَاءِ الرَّاشِدِينَ.", "soalan_ms": "a) 1- Apakah maksud 'al-Rasyidin' dan berapa lama tempoh pemerintahan mereka? 2- Sebutkan 3 nama Khulafa' Rasyidin.", "jawapan_ar": "١- الرَّاشِدُونَ: جَمْعُ رَاشِدٍ وَهُوَ الْمُسْتَقِيمُ عَلَى طَرِيقِ الْحَقِّ، وَمُدَّةُ حُكْمِهِمْ ثَلاَثُونَ (٣٠) سَنَةً. ٢- أَبُو بَكْرٍ الصِّدِّيقُ، عُمَرُ بْنُ الْخَطَّابِ، عُثْمَانُ بْنُ عَفَّانَ (وَعَلِيُّ بْنُ أَبِي طَالِبٍ).", "jawapan_ms": "1- Al-Rasyidin bermaksud orang yang lurus di atas jalan kebenaran; tempoh pemerintahan mereka 30 tahun. 2- Abu Bakar al-Siddiq, Umar al-Khattab, Uthman bin Affan." },
+          { "soalan_ar": "ب) بِمَاذَا اشْتُهِرَ أَبُو بَكْرٍ الصِّدِّيقُ فِي الْجَاهِلِيَّةِ؟ وَاذْكُرْ اثْنَيْنِ فَقَطْ مِنْ أَهَمِّ أَعْمَالِهِ.", "soalan_ms": "b) Dengan sifat apakah Abu Bakar terkenal pada zaman Jahiliah? Dan sebutkan 2 jasa utama beliau.", "jawapan_ar": "اشْتُهِرَ بِحَمِيدِ الأَخْلاَقِ وَحُسْنِ الْمُعَاشَرَةِ وَامْتِنَاعِهِ عَنْ شُرْبِ الْخَمْرِ. مِنْ أَعْمَالِهِ: ١- إِنْفَاذُ حَمْلَةِ أُسَامَةَ بْنِ زَيْدٍ. ٢- حَرْبُ الْمُرْتَدِّينَ (أَوْ جَمْعُ الْقُرْءَانِ، الْفُتُوحَاتُ).", "jawapan_ms": "Terkenal dengan akhlak mulia, pergaulan baik, dan tidak pernah minum arak. Jasa utama: 1- Menghantar tentera Usamah bin Zaid, 2- Memerangi golongan murtad." },
+          { "soalan_ar": "ج) مَنِ الَّذِي كَلَّفَهُ أَبُو بَكْرٍ بِجَمْعِ الْقُرْءَانِ؟ وَمَتَى تُوُفِّيَ أَبُو بَكْرٍ الصِّدِّيقُ؟", "soalan_ms": "c) Siapakah yang ditugaskan Abu Bakar mengumpul al-Quran? Dan bilakah Abu Bakar wafat?", "jawapan_ar": "كَلَّفَ زَيْدَ بْنَ ثَابِتٍ رَضِيَ اللهُ عَنْهُ. وَتُوُفِّيَ أَبُو بَكْرٍ فِي الْمَدِينَةِ سَنَةَ ١٣هـ.", "jawapan_ms": "Beliau menugaskan Zaid bin Thabit r.a., dan Abu Bakar wafat di Madinah pada tahun 13 Hijrah." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال الثالث", "tajuk_ar": "عمر بن الخطاب رضي الله عنه", "tajuk_ms": "Khalifah Umar bin al-Khattab r.a.",
+        "tip": "Dua syarat pembinaan bandar baharu zaman Umar: dekat dengan sumber air & padang rumput, serta menjadi pusat penempatan tentera Islam.",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- أَيْنَ وُلِدَ عُمَرُ بْنُ الْخَطَّابِ؟ وَمَا كُنْيَتُهُ؟  ٢- اُذْكُرْ ثَلاَثَةً فَقَطْ مِنَ التَّنْظِيمَاتِ الإِدَارِيَّةِ فِي عَهْدِهِ.", "soalan_ms": "a) 1- Di manakah Umar lahir dan apakah kunyahnya? 2- Sebutkan 3 penyusunan pentadbiran pada zamannya.", "jawapan_ar": "١- وُلِدَ فِي مَكَّةَ، وَكُنْيَتُهُ أَبُو حَفْصٍ. ٢- نِظَامُ الْخَرَاجِ وَالْجِزْيَةِ، إِنْشَاءُ الدَّوَاوِينِ، وَضْعُ التَّارِيخِ الْهِجْرِيِّ (أَوْ تَنْظِيمُ الْوِلاَيَاتِ، إِنْشَاءُ الْمُدُنِ).", "jawapan_ms": "1- Lahir di Makkah, kunyahnya Abu Hafs. 2- Sistem Kharaj & Jizyah, penubuhan Diwan, penetapan Kalendar Hijrah." },
+          { "soalan_ar": "ب) اُذْكُرِ الشَّرْطَيْنِ فِي بِنَاءِ الْمُدُنِ فِي عَهْدِ عُمَرَ بْنِ الْخَطَّابِ.", "soalan_ms": "b) Sebutkan dua syarat pembinaan bandar-bandar baharu pada zaman Umar bin al-Khattab.", "jawapan_ar": "١- أَنْ تَكُونَ قَرِيبَةً مِنَ الْمَاءِ وَالْمَرْعَى. ٢- أَنْ يَجْتَمِعَ فِيهَا الْمُسْلِمُونَ لِتَكُونَ قَوَاعِدَ انْطِلاَقٍ لِلْجُيُوشِ الإِسْلاَمِيَّةِ.", "jawapan_ms": "1- Berhampiran dengan sumber air dan padang rumput. 2- Menjadi penempatan umat Islam sebagai pangkalan gerakan tentera Islam." },
+          { "soalan_ar": "ج) اُذْكُرْ اثْنَيْنِ فَقَطْ مِنْ أَخْلاَقِ عُمَرَ بْنِ الْخَطَّابِ.", "soalan_ms": "c) Sebutkan dua sahaja daripada akhlak Umar bin al-Khattab r.a.", "jawapan_ar": "١- الشَّجَاعَةُ وَالْجُرْأَةُ وَالشِّدَّةُ فِي الْحَقِّ. ٢- الْعَدْلُ بَيْنَ النَّاسِ وَالزُّهْدُ فِي الدُّنْيَا وَالتَّوَاضُعُ لِلَّهِ.", "jawapan_ms": "1- Keberanian dan ketegasan menegakkan kebenaran. 2- Adil di kalangan rakyat, zuhud terhadap dunia, dan merendah diri kepada Allah." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال الرابع", "tajuk_ar": "عثمان بن عفان وعلي بن أبي طالب", "tajuk_ms": "Khalifah Uthman bin Affan & Ali bin Abi Talib",
+        "tip": "Uthman masuk Islam pada umur 34 tahun dan tidak menyertai Perang Badar kerana menjaga isterinya Ruqayyah yang sakit atas perintah Nabi ﷺ.",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- اُذْكُرْ نَسَبَ الْخَلِيفَةِ الثَّالِثِ وَمَا كُنْيَتُهُ؟  ٢- كَمْ عُمْرُ عُثْمَانَ عِنْدَمَا أَسْلَمَ؟ وَأَيَّةُ غَزْوَةٍ لَمْ يَحْضُرْ فِيهَا؟", "soalan_ms": "a) 1- Sebutkan nasab Khalifah ke-3 dan kunyahnya. 2- Umur Uthman ketika masuk Islam dan perang yang tidak disertainya?", "jawapan_ar": "١- عُثْمَانُ بْنُ عَفَّانَ بْنِ أَبِي الْعَاصِ الأُمَوِيُّ الْقُرَشِيُّ، كُنْيَتُهُ أَبُو عَمْرٍو. ٢- عُمْرُهُ ٣٤ سَنَةً، وَلَمْ يَحْضُرْ غَزْوَةَ بَدْرٍ.", "jawapan_ms": "1- Uthman bin Affan bin Abi al-'As al-Umawi al-Qurasyi, kunyahnya Abu Amru. 2- Berumur 34 tahun, dan tidak menyertai Perang Badar." },
+          { "soalan_ar": "ب) مَنْ زَوْجَةُ عَلِيِّ بْنِ أَبِي طَالِبٍ؟ اُذْكُرْ اثْنَيْنِ فَقَطْ مِنْ أَوَّلِيَّاتِهِ.", "soalan_ms": "b) Siapakah isteri Ali bin Abi Talib? Sebutkan dua sahaja daripada perkara pertama (awwaliyyat) beliau.", "jawapan_ar": "زَوْجَتُهُ فَاطِمَةُ بِنْتُ رَسُولِ اللهِ ﷺ. مِنْ أَوَّلِيَّاتِهِ: ١- أَوَّلُ مَنْ آمَنَ مِنَ الصِّبْيَانِ. ٢- أَوَّلُ فِدَائِيٍّ فِي الإِسْلاَمِ (أَوْ أَوَّلُ مَنْ نَقَلَ الْعَاصِمَةَ مِنَ الْمَدِينَةِ).", "jawapan_ms": "Isterinya Fatimah binti Rasulullah ﷺ. Perkara pertama: 1- Kanak-kanak pertama beriman, 2- Orang pertama berkorban menggantikan tempat tidur Nabi ﷺ." },
+          { "soalan_ar": "ج) مَتَى اسْتُشْهِدَ عَلِيُّ بْنُ أَبِي طَالِبٍ؟ وَكَمْ عُمْرُهُ عِنْدَمَا تُوُفِّيَ؟", "soalan_ms": "c) Bilakah Ali bin Abi Talib syahid? Dan berapakah umurnya ketika wafat?", "jawapan_ar": "اسْتُشْهِدَ سَنَةَ ٤٠هـ، وَعُمْرُهُ ثَلاَثٌ وَسِتُّونَ (٦٣) سَنَةً.", "jawapan_ms": "Beliau mati syahid pada tahun 40 Hijrah ketika berusia 63 tahun." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال الخامس", "tajuk_ar": "الدولة الأموية ومعاوية بن أبي سفيان", "tajuk_ms": "Kerajaan Umawiyah & Muawiyah bin Abi Sufyan",
+        "tip": "Muawiyah wafat di Damsyik pada tahun 60H ketika berusia 75 tahun (20 tahun menjadi gabenor dan 20 tahun menjadi khalifah).",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- مَنْ مُؤَسِّسُ الدَّوْلَةِ الأُمَوِيَّةِ؟ وَكَمْ مُدَّةُ حُكْمِهَا؟  ٢- اُذْكُرْ ثَلاَثَةً فَقَطْ مِنْ خُلَفَاءِ الدَّوْلَةِ الأُمَوِيَّةِ.", "soalan_ms": "a) 1- Siapakah pengasas Kerajaan Umawiyah dan berapa lama tempoh pemerintahannya? 2- Sebutkan 3 khalifah Bani Umayyah.", "jawapan_ar": "١- مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ، وَحَكَمَتْ ٩١ سَنَةً (٤١هـ - ١٣٢هـ). ٢- مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ، الْوَلِيدُ بْنُ عَبْدِ الْمَلِكِ، عُمَرُ بْنُ عَبْدِ الْعَزِيزِ.", "jawapan_ms": "1- Muawiyah bin Abi Sufyan; memerintah selama 91 tahun (41H–132H). 2- Muawiyah bin Abi Sufyan, al-Walid bin Abdul Malik, Umar bin Abdul Aziz." },
+          { "soalan_ar": "ب) اُذْكُرْ اثْنَيْنِ فَقَطْ مِنْ مُبْتَكَرَاتِ مُعَاوِيَةَ.", "soalan_ms": "b) Sebutkan dua sahaja daripada pembaharuan/ciptaan baharu Muawiyah.", "jawapan_ar": "١- مَصْلَحَةُ الْبَرِيدِ لإِيصَالِ الأَوَامِرِ وَالرَّسَائِلِ. ٢- مَصْلَحَةُ الشُّرْطَةِ لِحِفْظِ الأَمْنِ (أَوْ دِيوَانُ الْخَاتَمِ، بِنَاءُ الْمَقْصُورَةِ فِي الْمَسْجِدِ).", "jawapan_ms": "1- Perkhidmatan pos (al-Barid), 2- Jabatan Polis menjaga keselamatan (atau sistem cop mohor lilin, membina maqsurah di masjid)." },
+          { "soalan_ar": "ج) مَتَى تُوُفِّيَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ؟ وَكَمْ عُمْرُهُ عِنْدَمَا تُوُفِّيَ؟", "soalan_ms": "c) Bilakah Muawiyah bin Abi Sufyan wafat? Dan berapakah umurnya?", "jawapan_ar": "تُوُفِّيَ فِي دِمَشْقَ سَنَةَ ٦٠هـ (٦٨٠م)، وَعُمْرُهُ خَمْسٌ وَسَبْعُونَ (٧٥) سَنَةً.", "jawapan_ms": "Wafat di Damsyik pada tahun 60 Hijrah (680M) ketika berusia 75 tahun." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال السادس", "tajuk_ar": "الوليد بن عبد الملك وعمر بن عبد العزيز", "tajuk_ms": "Al-Walid bin Abdul Malik & Umar bin Abdul Aziz",
+        "tip": "Susunan jawapan tempat kosong (ب): الشبه -> الرأفة -> الجائع -> الكبير -> القليل -> لمساعدتهم.",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- مَعَ مَنْ خَرَجَ الْحُسَيْنُ إِلَى الْعِرَاقِ وَمَنْ قَتَلَهُ؟  ٢- اُذْكُرْ اثْنَيْنِ مِنْ أَسْبَابِ الرَّخَاءِ فِي عَهْدِ الْوَلِيدِ.", "soalan_ms": "a) 1- Dengan siapa Husain keluar ke Iraq dan siapa membunuhnya? 2- Sebutkan 2 sebab kemakmuran zaman al-Walid.", "jawapan_ar": "١- خَرَجَ بِأَهْلِهِ وَأَوْلاَدِهِ، وَقَتَلَهُ شِمْرُ بْنُ ذِي الْجَوْشَنِ وَشَبَثُ بْنُ رِبْعِيٍّ. ٢- خُلُوُّ الْمَمْلَكَةِ مِنَ الْفِتَنِ، وَوُجُودُ قُوَّادٍ عِظَامٍ (وَالْوَحْدَةُ الْقَوِيَّةُ).", "jawapan_ms": "1- Keluar bersama ahli keluarga dan anak-anaknya; dibunuh oleh Syimr bin Dzi al-Jausyan dan Syabath bin Rib'i. 2- Negara bebas fitnah dan lahirnya panglima perang hebat." },
+          { "soalan_ar": "ب) اِمْلَأِ الْفَرَاغَاتِ مُسْتَعِينًا بِالْكَلِمَاتِ الآتِيَةِ: ( الكبير - الجائع - الشبه - القليل - لمساعدتهم - الرأفة )", "soalan_ms": "b) Isikan tempat kosong sifat belas kasihan Umar bin Abdul Aziz.", "jawapan_ar": "١- الشَّبَهِ   ٢- الرَّأْفَةِ   ٣- الْجَائِعِ   ٤- الْكَبِيرِ   ٥- الْقَلِيلِ   ٦- لِمُسَاعَدَتِهِمْ", "jawapan_ms": "1- Persamaan (الشَّبَهِ), 2- Belas kasihan (الرَّأْفَةِ), 3- Yang lapar (الْجَائِعِ), 4- Yang tua (الْكَبِيرِ), 5- Yang sedikit (الْقَلِيلِ), 6- Untuk membantu mereka (لِمُسَاعَدَتِهِمْ)." },
+          { "soalan_ar": "ج) اُكْتُبْ اثْنَيْنِ فَقَطْ مِنْ قُوَّادِ الْفُتُوحَاتِ فِي عَهْدِ الْوَلِيدِ بْنِ عَبْدِ الْمَلِكِ.", "soalan_ms": "c) Tulis dua sahaja panglima penaklukan pada zaman al-Walid bin Abdul Malik.", "jawapan_ar": "١- مُوسَى بْنُ نُصَيْرٍ.  ٢- طَارِقُ بْنُ زِيَادٍ (أَوْ قُتَيْبَةُ بْنُ مُسْلِمٍ، مُحَمَّدُ بْنُ الْقَاسِمِ، الْحَجَّاجُ بْنُ يُوسُفَ).", "jawapan_ms": "1- Musa bin Nusair, 2- Tariq bin Ziyad (atau Qutaibah bin Muslim, Muhammad bin al-Qasim)." }
+        ]
+      },
+      {
+        "tahun": 2026, "bahagian": "القسم الثاني", "nombor_ar": "السؤال السابع", "tajuk_ar": "عبد الرحمن الداخل وسقوط الدولة الأموية", "tajuk_ms": "Abdul Rahman al-Dakhil & Kejatuhan Umawiyah",
+        "tip": "Perhatikan tanda (√) atau (X) pada (ب): item 2 salah kerana masuk Andalus tahun 138H (bukan 120H); item 6 salah kerana beliau membina Masjid Qurtubah (bukan Masjid Quba').",
+        "pecahan": [
+          { "soalan_ar": "أ) ١- مَنْ عَبْدُ الرَّحْمَنِ الدَّاخِلُ وَمَا لَقَبُهُ؟  ٢- اُذْكُرْ اثْنَيْنِ مِنْ حَسَنَاتِ عَبْدِ الرَّحْمَنِ الدَّاخِلِ.", "soalan_ms": "a) 1- Siapakah Abdul Rahman al-Dakhil dan apakah gelarannya? 2- Sebutkan 2 jasa kebaikannya.", "jawapan_ar": "١- عَبْدُ الرَّحْمَنِ بْنُ مُعَاوِيَةَ بْنِ هِشَامٍ (الْمُؤَسِّسُ الْحَقِيقِيُّ لِلدَّوْلَةِ الأُمَوِيَّةِ فِي الأَنْدَلُسِ)، وَلَقَبُهُ صَقْرُ قُرَيْشٍ. ٢- بِنَاءُ مَسْجِدِ قُرْطُبَةَ، إِنْشَاءُ الرُّصَافَةِ (أَوْ تَوْحِيدُ الشَّعْبِ، إِنْشَاءُ أَوَّلِ دَارٍ لِسَكِّ النُّقُودِ).", "jawapan_ms": "1- Abdul Rahman bin Muawiyah bin Hisyam (pengasas kerajaan Umawiyah di Andalus), digelar Saqr Quraisy (Helang Quraisy). 2- Membina Masjid Qurtubah dan taman al-Rusafah." },
+          { "soalan_ar": "ب) ضَعْ عَلاَمَةَ (√) أَوْ (X) أَمَامَ الْعِبَارَاتِ السِّتِّ.", "soalan_ms": "b) Letakkan tanda (√) bagi pernyataan betul dan (X) bagi salah (6 item).", "jawapan_ar": "١- ( √ )   ٢- ( X )   ٣- ( √ )   ٤- ( √ )   ٥- ( √ )   ٦- ( X )", "jawapan_ms": "1-(√), 2-(X) Masuk Andalus tahun 138H, 3-(√), 4-(√), 5-(√), 6-(X) Membina Masjid Qurtubah bukan Masjid Quba'." },
+          { "soalan_ar": "ج) بَيِّنْ اثْنَيْنِ فَقَطْ مِنَ الأَسْبَابِ الدَّاخِلِيَّةِ لِسُقُوطِ الدَّوْلَةِ الأُمَوِيَّةِ.", "soalan_ms": "c) Nyatakan dua sahaja faktor dalaman kejatuhan Kerajaan Umawiyah.", "jawapan_ar": "١- ظُهُورُ الْحَرَكَاتِ الْمُعَارِضَةِ لِلدَّوْلَةِ: الْخَوَارِجُ وَالشِّيعَةُ. ٢- نِظَامُ وِلاَيَةِ الْعَهْدِ وَالصِّرَاعُ الأُسَرِيُّ الأُمَوِيُّ عَلَى مَنْصِبِ الْخِلاَفَةِ (أَوْ ظُهُورُ الْعَصَبِيَّةِ الْجَاهِلِيَّةِ).", "jawapan_ms": "1- Muncul gerakan penentang seperti Khawarij dan Syiah. 2- Sistem putera mahkota dan perebutan kuasa di kalangan keluarga Umawiyah." }
+        ]
+      }
+    ];
+
+    const tarikhNotes = [
+      { "penggal": "Penggal 1", "bab": "Bab 1–3: Khulafa' Rasyidin, Abu Bakar & Umar", "tajuk_ms": "Pemerintahan Khulafa' Rasyidin (30 Tahun) & Jasa Awal", "isi_ar": "الْخُلَفَاءُ الرَّاشِدُونَ أَرْبَعَةٌ: أَبُو بَكْرٍ الصِّدِّيقُ (١١-١٣هـ)، عُمَرُ بْنُ الْخَطَّابِ (١٣-٢٣هـ)، عُثْمَانُ بْنُ عَفَّانَ (٢٣-٣٥هـ)، عَلِيُّ بْنُ أَبِي طَالِبٍ (٣٥-٤٠هـ). أَبْرَزُ أَعْمَالِ أَبِي بَكْرٍ: حَمْلَةُ أُسَامَةَ، حَرْبُ الْمُرْتَدِّينَ، جَمْعُ الْقُرْءَانِ. وَعُمَرُ: الدَّوَاوِينُ، التَّارِيخُ الْهِجْرِيُّ، الْعَسَسُ وَالْحِسْبَةُ.", "isi_ms": "Tempoh pemerintahan Khulafa' Rasyidin ialah 30 tahun (11H–40H). Abu Bakar mengukuhkan negara dan mengumpul al-Quran; Umar menubuhkan Diwan (al-Kharaj, al-Jund, al-'Ata'), memperkenalkan kalendar Hijrah, serta sistem rondaan malam ('Asas) dan Hisbah." },
+      { "penggal": "Penggal 1", "bab": "Bab 4–5: Uthman bin Affan & Ali bin Abi Talib", "tajuk_ms": "Penulisan Mushaf Uthmani, Perang Laut & Cabaran Fitnah", "isi_ar": "عُثْمَانُ (ذُو النُّورَيْنِ وَصَاحِبُ الْهِجْرَتَيْنِ): أَنْشَأَ الْبَحْرِيَّةَ الإِسْلاَمِيَّةَ (مَعْرَكَةُ ذَاتِ الصَّوَارِي ٢٤هـ) وَجَمَعَ النَّاسَ عَلَى مُصْحَفٍ وَاحِدٍ. عَلِيٌّ (أَبُو تُرَابٍ): نَقَلَ الْعَاصِمَةَ إِلَى الْكُوفَةِ وَقَاتَلَ الْخَوَارِجَ فِي النَّهْرَوَانِ سَنَةَ ٣٨هـ.", "isi_ms": "Khalifah Uthman menubuhkan armada laut pertama (menang Perang Zat al-Sawari 24H) dan menyatukan bacaan al-Quran dalam Mushaf Uthmani. Khalifah Ali memindahkan ibu kota ke Kufah agar berada di tengah wilayah Islam dan menewaskan pemberontak Khawarij di Nahrawan (38H)." },
+      { "penggal": "Semester 2", "bab": "Bab 6–8: Kerajaan Umawiyah, Muawiyah & Yazid", "tajuk_ms": "Tahun Perpaduan (41H), Damsyik & Peristiwa Karbala", "isi_ar": "تَأَسَّسَتِ الدَّوْلَةُ الأُمَوِيَّةُ سَنَةَ ٤١هـ (عَامُ الْجَمَاعَةِ) بِتَنَازُلِ الْحَسَنِ لِمُعَاوِيَةَ، وَحَكَمَتْ ٩١ سَنَةً (١٤ خَلِيفَةً) وَعَاصِمَتُهَا دِمَشْقُ وَلَوْنُ عَلَمِهَا أَحْمَرُ. أَبْرَزُ أَحْدَاثِ يَزِيدَ: مَقْتَلُ الْحُسَيْنِ بِكَرْبَلاَءَ وَوَقْعَةُ الْحَرَّةِ (٦٣هـ).", "isi_ms": "Kerajaan Umawiyah diasaskan pada tahun 41H (Tahun Perpaduan) dengan ibu kota Damsyik dan bendera merah, memerintah 91 tahun (14 khalifah). Zaman Yazid menyaksikan tragedi Karbala dan Perang Harrah (63H)." },
+      { "penggal": "Semester 2", "bab": "Bab 9–10: Al-Walid bin Abdul Malik & Umar bin Abdul Aziz", "tajuk_ms": "Zaman Keemasan Penaklukan & Khalifah Rasyidin Ke-5", "isi_ar": "عَهْدُ الْوَلِيدِ (٨٦-٩٦هـ): عَهْدُ فُتُوحَاتٍ عَظِيمَةٍ بِقِيَادَةِ مُوسَى بْنِ نُصَيْرٍ وَطَارِقِ بْنِ زِيَادٍ (الأَنْدَلُسُ)، قُتَيْبَةَ بْنِ مُسْلِمٍ (الصِّينُ)، وَمُحَمَّدِ بْنِ الْقَاسِمِ (السِّنْدُ). عُمَرُ بْنُ عَبْدِ الْعَزِيزِ (٩٩-١٠١هـ): خَامِسُ الْخُلَفَاءِ الرَّاشِدِينَ، أَعَادَ الْمَظَالِمَ وَأَوْقَفَ الْحُرُوبَ لِلدَّعْوَةِ بِالْحِكْمَةِ.", "isi_ms": "Zaman al-Walid merupakan era kemakmuran dan pembukaan wilayah besar di Andalus, China, dan Sindh. Umar bin Abdul Aziz pula dikenali sebagai Khalifah Rasyidin ke-5 kerana keadilannya mengembalikan harta rakyat dan mengutamakan dakwah secara berhikmah." },
+      { "penggal": "Semester 2", "bab": "Bab 11–13: Abdul Rahman al-Dakhil & Kejatuhan Umawiyah", "tajuk_ms": "Saqr Quraisy Di Andalus & Faktor Kejatuhan Dinasti", "isi_ar": "عَبْدُ الرَّحْمَنِ الدَّاخِلُ (صَقْرُ قُرَيْشٍ): دَخَلَ الأَنْدَلُسَ سَنَةَ ١٣٨هـ وَأَسَّسَ فِيهَا الدَّوْلَةَ الأُمَوِيَّةَ وَبَنَى مَسْجِدَ قُرْطُبَةَ. سَقَطَتِ الدَّوْلَةُ الأُمَوِيَّةُ بِدِمَشْقَ سَنَةَ ١٣٢هـ بِسَبَبِ الْعَصَبِيَّةِ وَنِظَامِ وِلاَيَةِ الْعَهْدِ وَظُهُورِ الدَّعْوَةِ الْعَبَّاسِيَّةِ.", "isi_ms": "Abdul Rahman al-Dakhil menyelamatkan diri ke Andalus (138H) dan membangunkan semula kerajaan Umawiyah di Cordoba selama 34 tahun. Dinasti Umawiyah di Damsyik tumbang pada tahun 132H akibat faktor dalaman (sistem putera mahkota & asabiyah) serta faktor luaran (gerakan rahsia Abbasiyah)." }
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const byId = id => document.getElementById(id);
+      const questionList = byId('tarikh-questions');
+      const noteList = byId('tarikh-notes');
+      const filterYear = byId('tarikh-filter-year');
+      const filterSection = byId('tarikh-filter-section');
+      const filterTerm = byId('tarikh-filter-term');
+      const search = byId('tarikh-search');
+      const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[char]);
+      let showTranslations = true;
+      let showAnswers = false;
+      let showTips = false;
+
+      function renderQuestions() {
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = tarikhQuestions.filter(question => {
+          const matchesYear = filterYear.value === 'semua' || String(question.tahun) === filterYear.value;
+          const matchesSection = filterSection.value === 'semua' || question.bahagian === filterSection.value;
+          const searchable = [
+            question.tajuk_ms, question.tajuk_ar, question.tip,
+            ...(question.pecahan || []).flatMap(part => [part.soalan_ar, part.soalan_ms, part.jawapan_ar, part.jawapan_ms])
+          ].join(' ').toLocaleLowerCase();
+          return matchesYear && matchesSection && (!query || searchable.includes(query));
+        });
+
+        byId('tarikh-stat-questions').textContent = String(tarikhQuestions.length);
+        if (!filtered.length) {
+          const message = tarikhQuestions.length
+            ? 'Tiada soalan yang sepadan dengan carian atau tapisan ini.'
+            : 'Bank soalan Al-Tarikh sedang disediakan. Kandungan peperiksaan yang disahkan akan dipaparkan di sini.';
+          questionList.innerHTML = `<div class="tauhid-empty"><p>${message}</p></div>`;
+          return;
+        }
+
+        questionList.innerHTML = filtered.map(question => `
+          <article class="tauhid-question-card">
+            <header class="tauhid-card-heading">
+              <div>
+                <span class="tauhid-question-meta">SMU ${escapeHtml(question.tahun)} <i aria-hidden="true">·</i> ${escapeHtml(question.bahagian || '')}</span>
+                <h3>${escapeHtml(question.tajuk_ms || question.nombor_ar || 'Soalan')}</h3>
+              </div>
+              ${question.nombor_ar ? `<span class="tauhid-question-number" lang="ar" dir="rtl">${escapeHtml(question.nombor_ar)}</span>` : ''}
+            </header>
+            ${(question.pecahan || []).map(part => `
+              <div class="tauhid-subquestion">
+                <p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.soalan_ar || '')}</p>
+                <p class="tauhid-translation ${showTranslations ? '' : 'is-hidden'}">${escapeHtml(part.soalan_ms || '')}</p>
+                <div class="tauhid-answer ${showAnswers ? '' : 'is-hidden'}">
+                  ${part.jawapan_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(part.jawapan_ar)}</p>` : ''}
+                  <p>${escapeHtml(part.jawapan_ms || '')}</p>
+                </div>
+              </div>
+            `).join('')}
+            ${question.tip ? `<p class="tauhid-tip ${showTips ? '' : 'is-hidden'}"><strong>Tip peperiksaan:</strong> ${escapeHtml(question.tip)}</p>` : ''}
+          </article>
+        `).join('');
+      }
+
+      function renderNotes() {
+        const selectedTerm = filterTerm.value;
+        const query = search.value.trim().toLocaleLowerCase();
+        const filtered = tarikhNotes.filter(note => {
+          const matchesTerm = selectedTerm === 'semua' || note.penggal === selectedTerm;
+          const searchable = [note.penggal, note.bab, note.tajuk_ms, note.isi_ar, note.isi_ms].join(' ').toLocaleLowerCase();
+          return matchesTerm && (!query || searchable.includes(query));
+        });
+
+        byId('tarikh-stat-notes').textContent = String(tarikhNotes.length);
+        if (!filtered.length) {
+          const message = tarikhNotes.length
+            ? 'Tiada nota yang sepadan dengan carian atau saringan ini.'
+            : 'Nota ringkas Al-Tarikh akan dipaparkan di sini apabila kandungan yang disahkan tersedia.';
+          noteList.innerHTML = `<div class="tauhid-empty"><p>${message}</p></div>`;
+          return;
+        }
+
+        noteList.innerHTML = filtered.map(note => `
+          <article class="tauhid-note-card">
+            <span class="tauhid-note-meta">${escapeHtml(note.penggal || '')} · ${escapeHtml(note.bab || '')}</span>
+            <h3>${escapeHtml(note.tajuk_ms || '')}</h3>
+            ${note.isi_ar ? `<p class="tauhid-arabic" lang="ar" dir="rtl">${escapeHtml(note.isi_ar)}</p>` : ''}
+            <p>${escapeHtml(note.isi_ms || '')}</p>
+          </article>
+        `).join('');
+      }
+
+      document.querySelectorAll('.tarikh-nav [data-panel]').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          const target = link.dataset.panel;
+          document.querySelectorAll('.tarikh-nav [data-panel]').forEach(item => item.classList.toggle('active', item === link));
+          byId('tarikh-bank').hidden = target !== 'bank';
+          byId('tarikh-notes-panel').hidden = target !== 'notes';
+        });
+      });
+
+      filterYear.addEventListener('change', renderQuestions);
+      filterSection.addEventListener('change', renderQuestions);
+      filterTerm.addEventListener('change', renderNotes);
+      search.addEventListener('input', () => {
+        renderQuestions();
+        renderNotes();
+      });
+
+      function wireToggle(id, label, getState, setState, visibleText, hiddenText) {
+        const button = byId(id);
+        button.addEventListener('click', () => {
+          setState(!getState());
+          button.setAttribute('aria-pressed', String(getState()));
+          button.textContent = getState() ? hiddenText : visibleText;
+          renderQuestions();
+        });
+        button.textContent = getState() ? hiddenText : visibleText;
+        button.setAttribute('aria-label', label);
+      }
+
+      wireToggle('tarikh-toggle-trans', 'Togol terjemahan Melayu', () => showTranslations, value => { showTranslations = value; }, 'Papar terjemahan', 'Sembunyi terjemahan');
+      wireToggle('tarikh-toggle-answers', 'Togol jawapan', () => showAnswers, value => { showAnswers = value; }, 'Papar jawapan', 'Sembunyi jawapan');
+      wireToggle('tarikh-toggle-tips', 'Togol tip peperiksaan', () => showTips, value => { showTips = value; }, 'Papar tip peperiksaan', 'Sembunyi tip peperiksaan');
+
+      renderQuestions();
+      renderNotes();
+    });
+  </script>
 </body>
 </html>
